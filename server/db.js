@@ -416,7 +416,7 @@ export const dbStore = {
   async updateUserRole(userId, role) {
     if (dbMode === 'mongodb') {
       if (!mongoose.Types.ObjectId.isValid(userId)) return null;
-      const doc = await UserModel.findByIdAndUpdate(userId, { role }, { new: true }).lean();
+      const doc = await UserModel.findByIdAndUpdate(userId, { role }, { returnDocument: 'after' }).lean();
       return doc ? { id: String(doc._id), name: doc.name, email: doc.email, role: doc.role } : null;
     }
     await executeSql('UPDATE users SET role = $1 WHERE id = $2', [role, userId]);
@@ -730,7 +730,7 @@ export const dbStore = {
       const doc = await ArtisanModel.findOneAndUpdate(
         filter,
         { verificationStatus, reviewNotes },
-        { new: true }
+        { returnDocument: 'after' }
       ).lean();
       return normalizeArtisan(doc);
     }
@@ -752,7 +752,7 @@ export const dbStore = {
           escalationNotes,
           sellerReference,
         },
-        { new: true }
+        { returnDocument: 'after' }
       ).lean();
       return doc ? formatMongoScan(doc) : null;
     }
@@ -786,7 +786,7 @@ export const dbStore = {
       const doc = await ScanModel.findByIdAndUpdate(
         scanId,
         { reviewStatus, expertNotes, reviewedBy, reviewedAt: new Date() },
-        { new: true }
+        { returnDocument: 'after' }
       ).lean();
       return doc ? formatMongoScan(doc) : null;
     }

@@ -1,6 +1,7 @@
 import { useCallback, useState } from 'react';
 import { imageUploadSchema } from '../schemas/imageUploadSchema';
 import { craftyApi } from '../services/apiClient';
+import { compressImageForUpload } from '../utils/imageCompress';
 
 const paletteFor = (craft) => {
   const name = `${craft?.name || ''} ${craft?.category || craft?.type || ''}`.toLowerCase();
@@ -45,7 +46,7 @@ const readAverageColour = (file) =>
     };
     image.onerror = () => {
       URL.revokeObjectURL(url);
-      reject(new Error('This image could not be read. Try another JPG or PNG.'));
+      reject(new Error('This image could not be read. Try another JPG, PNG, or WEBP.'));
     };
     image.src = url;
   });
@@ -68,11 +69,17 @@ export function useCraftScan() {
     setLoading(true);
 
     try {
+      const [compressedPrimary, compressedMacro, compressedGiTag] = await Promise.all([
+        compressImageForUpload(file, 1400, 0.84),
+        metadata.macroFile ? compressImageForUpload(metadata.macroFile, 1200, 0.82) : null,
+        metadata.giTagFile ? compressImageForUpload(metadata.giTagFile, 1200, 0.82) : null,
+      ]);
+
       const formData = new FormData();
-      formData.append('image', file);
+      formData.append('image', compressedPrimary);
       formData.append('craftId', selectedCraftId);
-      if (metadata.macroFile) formData.append('macroImage', metadata.macroFile);
-      if (metadata.giTagFile) formData.append('giTagImage', metadata.giTagFile);
+      if (compressedMacro) formData.append('macroImage', compressedMacro);
+      if (compressedGiTag) formData.append('giTagImage', compressedGiTag);
       if (metadata.claimedDistrict) formData.append('claimedDistrict', metadata.claimedDistrict);
       if (metadata.giTagInput) formData.append('giTagInput', metadata.giTagInput);
       if (metadata.quotedPrice) formData.append('quotedPrice', String(metadata.quotedPrice));
@@ -117,7 +124,7 @@ export function useCraftScan() {
           motifScore: similarity,
           colorScore: similarity,
           giScore: 78,
-          analysisEngine: 'browser-fallback',
+          analysisEngine: 'Crafty Local Check',
           palette: palette.label,
           createdAt: new Date().toISOString(),
           source: 'browser-fallback',

@@ -86,7 +86,7 @@ function CraftyApp({ page }) {
   const [certificateModalScan, setCertificateModalScan] = useState(null);
 
   const [query, setQuery] = useState('');
-  const [showAll, setShowAll] = useState(false);
+  const [showAll, setShowAll] = useState(true);
   const [stateFilter, setStateFilter] = useState('All states');
   const [districtFilter, setDistrictFilter] = useState('All districts');
   const [typeFilter, setTypeFilter] = useState('All types');
@@ -762,8 +762,11 @@ function CraftyApp({ page }) {
                         : 'Selected GI Reference'}
                     </span>
                     <span className="rounded-full border border-teal-400/30 bg-teal-500/15 px-2.5 py-1 text-[11px] font-semibold text-teal-200">
-                      {scan?.autoDetected ? 'Auto-Matched · ' : ''}GI #{craft.giNumber} ·{' '}
-                      {craft.registeredYear || craft.giYear}
+                      {isAutoDetect && !scan
+                        ? 'Auto-Match Active'
+                        : `${scan?.autoDetected ? 'Auto-Matched · ' : ''}GI #${craft.giNumber} · ${
+                            craft.registeredYear || craft.giYear
+                          }`}
                     </span>
                   </div>
 
@@ -1023,14 +1026,18 @@ function CraftyApp({ page }) {
                 </div>
 
                 <div className="mt-5 flex items-center justify-between border-t border-[#194750] pt-4 text-xs">
-                  <button
-                    type="button"
-                    onClick={() => routerNavigate(`/craft/${craft.id}`)}
-                    className="inline-flex items-center gap-1.5 font-semibold text-sky-300 hover:text-sky-200"
-                  >
-                    Inspect full GI checklist
-                    <ArrowRight size={13} />
-                  </button>
+                  {!isAutoDetect || scan ? (
+                    <button
+                      type="button"
+                      onClick={() => routerNavigate(`/craft/${craft.id}`)}
+                      className="inline-flex items-center gap-1.5 font-semibold text-sky-300 hover:text-sky-200"
+                    >
+                      Inspect full GI checklist
+                      <ArrowRight size={13} />
+                    </button>
+                  ) : (
+                    <span className="text-[#7ca6ae]">Craft details appear after scan</span>
+                  )}
                   <button
                     type="button"
                     onClick={() => navigate('library')}
@@ -1131,7 +1138,10 @@ function CraftyApp({ page }) {
 
               <button
                 type="button"
-                onClick={() => setGiOnly(!giOnly)}
+                onClick={() => {
+                  setGiOnly(!giOnly);
+                  setShowAll(true);
+                }}
                 className={`rounded-xl border px-3 py-2.5 text-xs font-semibold transition ${
                   giOnly
                     ? 'border-sky-400 bg-[#0f3944] text-sky-200'
@@ -1144,9 +1154,14 @@ function CraftyApp({ page }) {
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-            {(showAll || query || stateFilter !== 'All states' || typeFilter !== 'All types'
+            {(showAll ||
+            query ||
+            stateFilter !== 'All states' ||
+            districtFilter !== 'All districts' ||
+            typeFilter !== 'All types' ||
+            giOnly
               ? filtered
-              : crafts
+              : samples
             ).map((item) => {
               const saved = favorites.includes(item.id);
               return (
@@ -1434,13 +1449,29 @@ function CraftyApp({ page }) {
                         </p>
                       </div>
                     </div>
-                    <div className="flex shrink-0 items-center gap-1.5">
+                    <div className="flex shrink-0 flex-wrap items-center gap-1.5">
                       <button
                         type="button"
                         onClick={() => setCertificateModalScan(item)}
                         className="rounded-lg border border-[#225c67] bg-[#0c2d37] px-2.5 py-1.5 text-[11px] font-semibold text-sky-200 hover:bg-[#12404b]"
                       >
                         Certificate
+                      </button>
+                      <button
+                        type="button"
+                        disabled={escalatingId === item.id || item.reviewStatus === 'escalated'}
+                        onClick={() => handleEscalateScan(item)}
+                        className="rounded-lg border border-[#1f535c] bg-[#072028] px-2.5 py-1.5 text-[11px] font-semibold text-teal-300 hover:bg-[#0d333d] disabled:opacity-60"
+                      >
+                        {item.reviewStatus === 'escalated'
+                          ? 'In Review'
+                          : item.reviewStatus === 'expert_verified'
+                          ? '✓ Verified'
+                          : item.reviewStatus === 'expert_flagged'
+                          ? 'Flagged'
+                          : escalatingId === item.id
+                          ? 'Sending...'
+                          : 'Review'}
                       </button>
                       <button
                         type="button"
@@ -1566,6 +1597,19 @@ function CraftyApp({ page }) {
                 <span className="text-sm font-semibold text-[#eef9fa]">{certResult.verdict}</span>
                 <span className="text-xl font-bold text-sky-300">{certResult.overallScore}%</span>
               </div>
+              <button
+                type="button"
+                onClick={() =>
+                  setCertificateModalScan({
+                    ...certResult,
+                    confidence: certResult.overallScore,
+                  })
+                }
+                className="mt-4 inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-teal-400 to-sky-400 px-4 py-2 text-xs font-bold text-[#05181e] hover:brightness-105"
+              >
+                <Award size={14} />
+                Open Printable Certificate
+              </button>
             </div>
           )}
         </section>

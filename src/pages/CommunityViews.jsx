@@ -16,6 +16,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { craftyApi, resolveAssetUrl } from '../services/apiClient';
+import { compressImageForUpload } from '../utils/imageCompress';
 
 export function ArtisansDirectoryPage({ crafts, account }) {
   const [artisans, setArtisans] = useState([]);
@@ -97,12 +98,15 @@ export function ArtisansDirectoryPage({ crafts, account }) {
       const payload = new FormData();
       payload.append('guildName', String(form.get('guildName') || ''));
       payload.append('craftId', String(form.get('craftId') || ''));
+      payload.append('state', String(form.get('state') || ''));
+      payload.append('district', String(form.get('district') || ''));
       payload.append('giAuthorizedNo', String(form.get('giAuthorizedNo') || ''));
       payload.append('workshopAddress', String(form.get('workshopAddress') || ''));
       payload.append('contactEmail', String(form.get('contactEmail') || account?.email || ''));
       payload.append('specialties', String(form.get('specialties') || ''));
       if (productPhoto?.file) {
-        payload.append('productImage', productPhoto.file);
+        const compressedPhoto = await compressImageForUpload(productPhoto.file, 1200, 0.82);
+        payload.append('productImage', compressedPhoto);
       }
 
       await craftyApi.applyArtisan(payload);
@@ -203,6 +207,22 @@ export function ArtisansDirectoryPage({ crafts, account }) {
                 name="contactEmail"
                 defaultValue={account?.email || ''}
                 placeholder="guild@example.org"
+                className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-sm text-[#eef9fa]"
+              />
+            </label>
+            <label className="block text-xs font-semibold text-[#9ac2c9]">
+              State (Optional)
+              <input
+                name="state"
+                placeholder="Defaults to craft state"
+                className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-sm text-[#eef9fa]"
+              />
+            </label>
+            <label className="block text-xs font-semibold text-[#9ac2c9]">
+              District / City (Optional)
+              <input
+                name="district"
+                placeholder="Defaults to craft district"
                 className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-sm text-[#eef9fa]"
               />
             </label>

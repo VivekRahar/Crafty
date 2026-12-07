@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
 /**
- * Zod Validation Schemas for Pramaan
+ * Zod Validation Schemas for Crafty
  *
  * Demonstrates Unit IV:
  * - Declarative schema validation
