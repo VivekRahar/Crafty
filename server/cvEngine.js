@@ -226,8 +226,13 @@ async function getReferenceSignature(craft) {
     referenceSigCache.set(craft.id, null);
     return null;
   }
-  const filePath = path.join(publicDir, rel);
-  if (!fs.existsSync(filePath)) {
+  const cleanRel = rel.replace(/^\//, '');
+  const candidates = [
+    path.join(publicDir, cleanRel),
+    path.join(process.cwd(), 'public', cleanRel),
+  ];
+  const filePath = candidates.find((p) => fs.existsSync(p));
+  if (!filePath) {
     referenceSigCache.set(craft.id, null);
     return null;
   }

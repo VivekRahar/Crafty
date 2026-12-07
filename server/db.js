@@ -15,13 +15,18 @@ const rootDir = path.resolve(__dirname, '..');
 let pgPool = null;
 let sqliteDb = null;
 let dbMode = 'sqlite';
+let initPromise = null;
 
 function toSqliteSql(sql) {
   return sql.replace(/\$(\d+)/g, '?');
 }
 
 function loadSeedCrafts() {
-  const craftsPath = path.join(rootDir, 'src', 'data', 'crafts.json');
+  const candidates = [
+    path.join(rootDir, 'src', 'data', 'crafts.json'),
+    path.join(process.cwd(), 'src', 'data', 'crafts.json'),
+  ];
+  const craftsPath = candidates.find((p) => fs.existsSync(p)) || candidates[0];
   return JSON.parse(fs.readFileSync(craftsPath, 'utf8'));
 }
 
@@ -129,23 +134,37 @@ async function executeSql(sql, params = []) {
   return stmt.run(...params);
 }
 
+export async function ensureDatabase() {
+  if (!initPromise) {
+    initPromise = initDatabase().catch((err) => {
+      initPromise = null;
+      throw err;
+    });
+  }
+  return initPromise;
+}
+
 export async function initDatabase() {
   const mongoUri = process.env.MONGODB_URI?.trim();
   const databaseUrl = process.env.DATABASE_URL?.trim();
 
   if (mongoUri) {
-    await mongoose.connect(mongoUri);
+    if (mongoose.connection.readyState !== 1) {
+      await mongoose.connect(mongoUri);
+    }
     dbMode = 'mongodb';
     const seedCrafts = loadSeedCrafts();
-    await CraftModel.bulkWrite(
-      seedCrafts.map((craft) => ({
-        updateOne: {
-          filter: { id: craft.id },
-          update: { $set: craft },
-          upsert: true,
-        },
-      }))
-    );
+    if ((await CraftModel.countDocuments()) < seedCrafts.length) {
+      await CraftModel.bulkWrite(
+        seedCrafts.map((craft) => ({
+          updateOne: {
+            filter: { id: craft.id },
+            update: { $set: craft },
+            upsert: true,
+          },
+        }))
+      );
+    }
     if ((await ArtisanModel.countDocuments()) === 0) {
       await ArtisanModel.insertMany(SEED_ARTISANS);
     }

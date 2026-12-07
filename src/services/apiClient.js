@@ -16,7 +16,7 @@ export function setAuthToken(token) {
 
 export function resolveAssetUrl(pathOrUrl) {
   if (!pathOrUrl) return '';
-  if (/^https?:\/\//i.test(pathOrUrl) || pathOrUrl.startsWith('blob:')) {
+  if (/^https?:\/\//i.test(pathOrUrl) || pathOrUrl.startsWith('blob:') || pathOrUrl.startsWith('data:')) {
     return pathOrUrl;
   }
   return `${API_BASE}${pathOrUrl.startsWith('/') ? '' : '/'}${pathOrUrl}`;
