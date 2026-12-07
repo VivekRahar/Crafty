@@ -1,5 +1,35 @@
 [
   {
+    "id": "paintings-art-gallery",
+    "name": "Paintings",
+    "state": "All India",
+    "district": "Art Studio",
+    "giStatus": "Collection",
+    "giYear": 2026,
+    "giNumber": "ART-01",
+    "type": "Paintings",
+    "description": "Paintings, illustrations, anime art, series posters, and regional canvas artwork.",
+    "keyFeatures": [
+      {
+        "name": "Brush & Linework",
+        "expected": "Distinctive composition, shading, and line detail",
+        "technique": "Illustration & painting"
+      },
+      {
+        "name": "Colour Palette",
+        "expected": "Balanced tonal contrast and pigment clarity",
+        "technique": "Visual colour composition"
+      },
+      {
+        "name": "Surface Medium",
+        "expected": "Canvas, paper, or print finish",
+        "technique": "Art studio medium"
+      }
+    ],
+    "imageUrl": "/crafts/paintings-art-gallery.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
     "id": "pashmina-kashmir",
     "name": "Kashmiri Pashmina",
     "state": "Jammu & Kashmir",
@@ -29,7 +59,7 @@
         "technique": "Traditional vat dyeing by Rangrez"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/pashmina-kashmir.jpg",
     "giNumber": "0046",
     "type": "Textiles",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -64,7 +94,7 @@
         "technique": "Pure Katan degummed mulberry silk"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/banarasi-brocade.jpg",
     "giNumber": "0099",
     "type": "Textiles",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -99,7 +129,7 @@
         "technique": "Natural glaze contraction during cooling"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/jaipur-blue-pottery.jpg",
     "giNumber": "0066",
     "type": "Pottery & Ceramics",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -134,7 +164,7 @@
         "technique": "Traditional Mithila folk iconography"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/madhubani-painting.jpg",
     "giNumber": "0037",
     "type": "Painting",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -169,7 +199,7 @@
         "technique": "Hand-lathe gouge chisel rounding"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/channapatna-toys.jpg",
     "giNumber": "0023",
     "type": "Woodcraft",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -204,7 +234,7 @@
         "technique": "Petni handloom interweaving"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/kancheepuram-silk.jpg",
     "giNumber": "0015",
     "type": "Textiles",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -239,7 +269,7 @@
         "technique": "River sand buffing and mustard oil wash"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590736969955-71cc94801759?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/bastar-dhokra.jpg",
     "giNumber": "0083",
     "type": "Metalware",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -274,7 +304,7 @@
         "technique": "Oil bath soaking for flexibility"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/kolhapuri-chappal.jpg",
     "giNumber": "0169",
     "type": "Leather Craft",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -294,7 +324,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/bagru-print.jpg",
     "giNumber": "183",
     "type": "Textiles",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -314,7 +344,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/kota-doria.jpg",
     "giNumber": "12",
     "type": "Textiles",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -334,7 +364,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/sanganeri-print.jpg",
     "giNumber": "147",
     "type": "Textiles",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -354,7 +384,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/molela-clay.jpg",
     "giNumber": "67",
     "type": "Pottery",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -374,7 +404,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/thewa-art.jpg",
     "giNumber": "244",
     "type": "Metalwork",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -394,7 +424,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1565193298595-6c7b7b8a9e5d?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/pokaran-pottery.jpg",
     "giNumber": "519",
     "type": "Pottery",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -414,7 +444,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1599940824399-b87987ceb72a?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/sojat-mehndi.jpg",
     "giNumber": "628",
     "type": "Natural dye",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -434,7 +464,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/jodhpur-bandhej.jpg",
     "giNumber": "751",
     "type": "Textiles",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -454,7 +484,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/makrana-marble.jpg",
     "giNumber": "405",
     "type": "Stone craft",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -474,7 +504,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/udaipur-koftgari.jpg",
     "giNumber": "747",
     "type": "Metalwork",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -494,7 +524,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/orissa-pattachitra.jpg",
     "giNumber": "88",
     "type": "Painting",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -514,7 +544,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/bidriware.jpg",
     "giNumber": "20",
     "type": "Metalwork",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -534,7 +564,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/kullu-shawl.jpg",
     "giNumber": "19",
     "type": "Textiles",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -554,7 +584,7 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/phulkari.jpg",
     "giNumber": "27",
     "type": "Embroidery",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
@@ -574,9 +604,1779 @@
         "technique": "Visual reference only"
       }
     ],
-    "imageUrl": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/crafts/pochampally-ikat.jpg",
     "giNumber": "4",
     "type": "Textiles",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "srikalahasti-kalamkari",
+    "name": "Srikalahasti Kalamkari",
+    "state": "Andhra Pradesh",
+    "district": "Tirupati",
+    "giStatus": "Registered",
+    "giYear": 2006,
+    "giNumber": "0042",
+    "type": "Paintings",
+    "description": "Freehand narrative textile painting drawn with a tamarind-charcoal bamboo kalam pen and fermented natural vegetable dyes.",
+    "keyFeatures": [
+      {
+        "name": "Bamboo Kalam Linework",
+        "expected": "Organic freehand black myrobalan outlines without block repeats",
+        "technique": "Hand-drawn bamboo nib"
+      },
+      {
+        "name": "Natural Alum Mordant",
+        "expected": "Muted indigo, madder red, and turmeric tones",
+        "technique": "Buffalo milk & myrobalan bath"
+      },
+      {
+        "name": "Mythological Narrative",
+        "expected": "Dense Ramayana and Mahabharata border panels",
+        "technique": "Continuous storytelling scroll"
+      }
+    ],
+    "imageUrl": "/crafts/srikalahasti-kalamkari.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "kondapalli-toys",
+    "name": "Kondapalli Bommalu (Toys)",
+    "state": "Andhra Pradesh",
+    "district": "NTR (Kondapalli)",
+    "giStatus": "Registered",
+    "giYear": 2008,
+    "giNumber": "0074",
+    "type": "Woodcraft",
+    "description": "Lightweight carved Tella Poniki softwood figurines joined with tamarind-seed paste and painted in vibrant mineral hues.",
+    "keyFeatures": [
+      {
+        "name": "Tella Poniki Softwood",
+        "expected": "Featherlight carved wood joints sealed with makku paste",
+        "technique": "Hand chisel carving"
+      },
+      {
+        "name": "Natural Lac & Enamel",
+        "expected": "Bright traditional folk colours with matte-satin finish",
+        "technique": "Hand-brushed layering"
+      },
+      {
+        "name": "Village & Dashavatara Themes",
+        "expected": "Classic Ambari elephant, bullock cart, and dancing doll forms",
+        "technique": "Traditional folk proportion"
+      }
+    ],
+    "imageUrl": "/crafts/kondapalli-toys.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "apatani-textile",
+    "name": "Apatani Handloom Textiles",
+    "state": "Arunachal Pradesh",
+    "district": "Lower Subansiri",
+    "giStatus": "Registered",
+    "giYear": 2022,
+    "giNumber": "0911",
+    "type": "Textiles",
+    "description": "Geometric backstrap-loom cotton and wool textiles woven by Apatani women with striking zigzag, diamond, and stripe motifs.",
+    "keyFeatures": [
+      {
+        "name": "Loin-Loom Tension",
+        "expected": "Tight ribbed handwoven cotton structure with raised extra-weft",
+        "technique": "Backstrap waist loom"
+      },
+      {
+        "name": "Geometric Tribal Motifs",
+        "expected": "Sharp diamond and serrated zig-zag bands in black, red, and yellow",
+        "technique": "Supplementary weft inlay"
+      },
+      {
+        "name": "Selvedge Authenticity",
+        "expected": "Firm woven side edges without machine overlock",
+        "technique": "Continuous warp weaving"
+      }
+    ],
+    "imageUrl": "/crafts/apatani-textile.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "monpa-handmade-paper",
+    "name": "Monpa Handmade Paper & Thangka",
+    "state": "Arunachal Pradesh",
+    "district": "Tawang",
+    "giStatus": "Registered",
+    "giYear": 2021,
+    "giNumber": "0892",
+    "type": "Paintings",
+    "description": "Sacred Buddhist manuscript paper crafted from Shugu Sheng tree bark alongside mineral-pigment Thangka scroll art.",
+    "keyFeatures": [
+      {
+        "name": "Shugu Sheng Bark Fibre",
+        "expected": "Textured deckle-edge fibrous sheet resistant to insects",
+        "technique": "Bark boiling & screen moulding"
+      },
+      {
+        "name": "Mineral Thangka Pigments",
+        "expected": "Fine gold-line iconography and balanced mandala symmetry",
+        "technique": "Fine squirrel-hair brush"
+      },
+      {
+        "name": "Monastic Craft Lineage",
+        "expected": "Traditional Tawang monastery motifs and natural gum binder",
+        "technique": "Himalayan scroll craft"
+      }
+    ],
+    "imageUrl": "/crafts/monpa-handmade-paper.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "muga-silk-assam",
+    "name": "Muga Silk of Assam",
+    "state": "Assam",
+    "district": "Kamrup (Sualkuchi)",
+    "giStatus": "Registered",
+    "giYear": 2007,
+    "giNumber": "0055",
+    "type": "Textiles",
+    "description": "Rare golden-hued wild silk spun from Antheraea assamensis cocoons, prized for natural golden lustre that deepens with washing.",
+    "keyFeatures": [
+      {
+        "name": "Natural Golden Sheen",
+        "expected": "Warm honey-gold metallic glow without synthetic dye",
+        "technique": "Wild cocoon reeling"
+      },
+      {
+        "name": "Kinkhwab & Mirizim Motifs",
+        "expected": "Traditional Assamese lion, floral jaapi, and diamond weaves",
+        "technique": "Throw-shuttle pit loom"
+      },
+      {
+        "name": "Weave Irregularity",
+        "expected": "Subtle hand-reeled slubs along crisp mulberry-blend borders",
+        "technique": "Handloom Sualkuchi weaving"
+      }
+    ],
+    "imageUrl": "/crafts/muga-silk-assam.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "assam-cane-bamboo",
+    "name": "Assam Cane & Bamboo Craft",
+    "state": "Assam",
+    "district": "Barpeta",
+    "giStatus": "Registered",
+    "giYear": 2019,
+    "giNumber": "0712",
+    "type": "Bamboo & Cane",
+    "description": "Intricately plaited bamboo Jaapi headgear, woven baskets, and bent-cane furniture built without nails.",
+    "keyFeatures": [
+      {
+        "name": "Split-Bamboo Plaiting",
+        "expected": "Fine hexagonal and herringbone weaves using seasoned jati bamboo",
+        "technique": "Hand splitting & shaving"
+      },
+      {
+        "name": "Cane Binding Joints",
+        "expected": "Tightly lashed rattan cane rims without metal fasteners",
+        "technique": "Steam bending & binding"
+      },
+      {
+        "name": "Traditional Jaapi Finish",
+        "expected": "Domed concentric bamboo ribs with red and black cloth applique",
+        "technique": "Ceremonial weaving"
+      }
+    ],
+    "imageUrl": "/crafts/assam-cane-bamboo.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "bhagalpuri-tussar-silk",
+    "name": "Bhagalpuri Tussar Silk",
+    "state": "Bihar",
+    "district": "Bhagalpur",
+    "giStatus": "Registered",
+    "giYear": 2013,
+    "giNumber": "0185",
+    "type": "Textiles",
+    "description": "Breathable textured wild tussar silk woven in Bhagalpur, distinguished by rich natural slubs and earthy neutral shades.",
+    "keyFeatures": [
+      {
+        "name": "Organic Tussar Slubs",
+        "expected": "Distinct uneven hand-spun yarn texture across warp and weft",
+        "technique": "Thigh-reeled ghicha yarn"
+      },
+      {
+        "name": "Earthy Mineral Palette",
+        "expected": "Fawn, honey, olive, and vegetable-dyed border stripes",
+        "technique": "Natural vat dyeing"
+      },
+      {
+        "name": "Pit-Loom Selvedge",
+        "expected": "Clean handwoven shuttle return edges",
+        "technique": "Traditional Bhagalpur loom"
+      }
+    ],
+    "imageUrl": "/crafts/bhagalpuri-tussar-silk.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "champa-kosa-silk",
+    "name": "Champa Kosa Silk Weaving",
+    "state": "Chhattisgarh",
+    "district": "Janjgir-Champa",
+    "giStatus": "Registered",
+    "giYear": 2018,
+    "giNumber": "0614",
+    "type": "Textiles",
+    "description": "Sturdy yet luminous wild kosa silk handwoven in Champa with tribal geometric borders and natural dye tones.",
+    "keyFeatures": [
+      {
+        "name": "Kosa Yarn Body",
+        "expected": "Crisp matte-golden grain stronger than standard mulberry silk",
+        "technique": "Cocoon boiling & hand reeling"
+      },
+      {
+        "name": "Tribal Temple Borders",
+        "expected": "Sharp kumbha and rudraksha border motifs along pallu",
+        "technique": "Extra-warp dobby shedding"
+      },
+      {
+        "name": "Natural Dye Finish",
+        "expected": "Warm bark, lac, and haldi tones with zero harsh chemical gloss",
+        "technique": "Traditional weaver dye vat"
+      }
+    ],
+    "imageUrl": "/crafts/champa-kosa-silk.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "goa-kunbi-sari",
+    "name": "Goa Kunbi Handloom Sari",
+    "state": "Goa",
+    "district": "South Goa",
+    "giStatus": "Registered",
+    "giYear": 2019,
+    "giNumber": "0744",
+    "type": "Textiles",
+    "description": "Historic red-and-white checkered handloom cotton sari with subtle dobby borders worn by Goa indigenous Kunbi community.",
+    "keyFeatures": [
+      {
+        "name": "Classic Check Grid",
+        "expected": "Balanced crimson and unbleached cotton checks",
+        "technique": "Handloom pit weaving"
+      },
+      {
+        "name": "Dobby Border Stripes",
+        "expected": "Crisp multi-band red, white, and black border lines",
+        "technique": "Cotton warp preparation"
+      },
+      {
+        "name": "Breathable Handspun Feel",
+        "expected": "Soft textured weave suited to coastal humidity",
+        "technique": "Natural cotton sizing"
+      }
+    ],
+    "imageUrl": "/crafts/goa-kunbi-sari.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "goan-terracotta-azulejos",
+    "name": "Goan Terracotta & Azulejos Craft",
+    "state": "Goa",
+    "district": "North Goa (Bardez)",
+    "giStatus": "Registered",
+    "giYear": 2021,
+    "giNumber": "0850",
+    "type": "Pottery",
+    "description": "Hand-painted blue-and-white tin-glazed ceramic tiles and red coastal terracotta ware reflecting Indo-Portuguese artistry.",
+    "keyFeatures": [
+      {
+        "name": "Cobalt Brushwork",
+        "expected": "Hand-painted maritime and floral strokes on white glazed bisque",
+        "technique": "Freehand glaze brushwork"
+      },
+      {
+        "name": "Red Laterite Clay",
+        "expected": "Porous warm terracotta base on unglazed underside",
+        "technique": "Wheel throwing & kiln firing"
+      },
+      {
+        "name": "Glaze Craquelure",
+        "expected": "Subtle glassy surface variation from small batch kiln firing",
+        "technique": "Traditional studio glazing"
+      }
+    ],
+    "imageUrl": "/crafts/goan-terracotta-azulejos.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "patan-patola",
+    "name": "Patan Patola Double Ikat",
+    "state": "Gujarat",
+    "district": "Patan",
+    "giStatus": "Registered",
+    "giYear": 2013,
+    "giNumber": "0232",
+    "type": "Textiles",
+    "description": "World-renowned double ikat silk where both warp and weft are resist-dyed before weaving for identical reversible patterns.",
+    "keyFeatures": [
+      {
+        "name": "Reversible Identical Face",
+        "expected": "Both front and reverse sides display equally crisp motif edges",
+        "technique": "Double-ikat alignment"
+      },
+      {
+        "name": "Natural Madder & Indigo",
+        "expected": "Rich jewel tones with characteristic soft feathered ikat step",
+        "technique": "Clamp resist yarn tying"
+      },
+      {
+        "name": "Navratna & Fulwali Grids",
+        "expected": "Traditional geometric lattice and parrot-elephant motifs",
+        "technique": "Tilted pit-loom weaving"
+      }
+    ],
+    "imageUrl": "/crafts/patan-patola.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "kutch-rogan-art",
+    "name": "Kutch Rogan Painting",
+    "state": "Gujarat",
+    "district": "Kutch",
+    "giStatus": "Registered",
+    "giYear": 2020,
+    "giNumber": "0819",
+    "type": "Paintings",
+    "description": "Rare castor-oil paste relief painting applied onto dark cotton fabric with an iron stylus and folded for mirror symmetry.",
+    "keyFeatures": [
+      {
+        "name": "Raised Elastic Paste",
+        "expected": "Thick lustrous 3D castor-oil paint threads sitting atop cloth",
+        "technique": "Boiled castor-oil rogan"
+      },
+      {
+        "name": "Mirror-Fold Symmetry",
+        "expected": "Exact symmetrical Tree-of-Life motifs from cloth folding",
+        "technique": "Iron stylus trailing"
+      },
+      {
+        "name": "Natural Pigment Sheen",
+        "expected": "Vibrant turmeric yellow, crimson, and indigo on dark cotton",
+        "technique": "Mineral pigment mixing"
+      }
+    ],
+    "imageUrl": "/crafts/kutch-rogan-art.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "panipat-dhurrie",
+    "name": "Panipat Handloom Dhurrie",
+    "state": "Haryana",
+    "district": "Panipat",
+    "giStatus": "Registered",
+    "giYear": 2018,
+    "giNumber": "0635",
+    "type": "Textiles",
+    "description": "Heavyweight reversible flat-woven cotton and wool floor rugs featuring bold geometric stripes and medallion patterns.",
+    "keyFeatures": [
+      {
+        "name": "Reversible Flat Weave",
+        "expected": "Zero pile with identical geometric design visible on both faces",
+        "technique": "Panja beater compaction"
+      },
+      {
+        "name": "Thick Cotton Warp",
+        "expected": "Tightly packed weft ribs giving crisp ridge texture",
+        "technique": "Heavy pit/frame loom"
+      },
+      {
+        "name": "Geometric Color Blocks",
+        "expected": "Clean stepped chevron and stripe transitions",
+        "technique": "Hand-dyed yarn bundles"
+      }
+    ],
+    "imageUrl": "/crafts/panipat-dhurrie.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "rewari-brassware",
+    "name": "Rewari Heritage Brassware",
+    "state": "Haryana",
+    "district": "Rewari",
+    "giStatus": "Registered",
+    "giYear": 2019,
+    "giNumber": "0705",
+    "type": "Metalwork",
+    "description": "Hand-beaten and lathe-finished brass utensils, ceremonial kalash vessels, and engraved ritual lamps.",
+    "keyFeatures": [
+      {
+        "name": "Hand-Hammered Dimples",
+        "expected": "Subtle planishing hammer facets visible on curved shoulders",
+        "technique": "Cold hammering & shaping"
+      },
+      {
+        "name": "Engraved Floral Bands",
+        "expected": "Fine chisel-cut geometric bands around vessel necks",
+        "technique": "Hand engraving chisel"
+      },
+      {
+        "name": "Solid Brass Weight",
+        "expected": "Dense heavy gauge with warm natural golden patina",
+        "technique": "Sand-cast & beaten sheet"
+      }
+    ],
+    "imageUrl": "/crafts/rewari-brassware.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "kangra-painting",
+    "name": "Kangra Miniature Painting",
+    "state": "Himachal Pradesh",
+    "district": "Kangra",
+    "giStatus": "Registered",
+    "giYear": 2012,
+    "giNumber": "0372",
+    "type": "Paintings",
+    "description": "Delicate Pahari miniature paintings on handmade wasli paper depicting lyrical nature, Krishna lore, and fine architectural detail.",
+    "keyFeatures": [
+      {
+        "name": "Fine Squirrel-Hair Line",
+        "expected": "Microscopic contour delicacy in eyes, foliage, and drapery",
+        "technique": "Single-hair brush work"
+      },
+      {
+        "name": "Wasli Paper Base",
+        "expected": "Multi-layered hand-burnished paper with agate stone polish",
+        "technique": "Agate stone burnishing"
+      },
+      {
+        "name": "Mineral & Gold Leaf",
+        "expected": "Luminous lapis blue, malachite green, and shell-gold accents",
+        "technique": "Stone pigment grinding"
+      }
+    ],
+    "imageUrl": "/crafts/kangra-painting.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "sohrai-khovar-painting",
+    "name": "Sohrai-Khovar Painting",
+    "state": "Jharkhand",
+    "district": "Hazaribagh",
+    "giStatus": "Registered",
+    "giYear": 2020,
+    "giNumber": "0571",
+    "type": "Paintings",
+    "description": "Matriarchal mud-wall and paper mural art using natural earth ochres, kaolin white, and comb-scraped sgraffito textures.",
+    "keyFeatures": [
+      {
+        "name": "Comb-Scraped Sgraffito",
+        "expected": "Distinctive combed zig-zag and spotted patterns scratched into clay slip",
+        "technique": "Broken bamboo comb & twig"
+      },
+      {
+        "name": "Four-Earth Palette",
+        "expected": "Natural red hematite, yellow ochre, manganese black, and kaolin white",
+        "technique": "Local river-clay pigments"
+      },
+      {
+        "name": "Wildlife & Fertility Motifs",
+        "expected": "Peacocks, horned cattle, and floral mandalas",
+        "technique": "Ritual mural tradition"
+      }
+    ],
+    "imageUrl": "/crafts/sohrai-khovar-painting.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "saraikela-dokra-mask",
+    "name": "Saraikela Chhau Mask & Dokra",
+    "state": "Jharkhand",
+    "district": "Seraikela Kharsawan",
+    "giStatus": "Registered",
+    "giYear": 2018,
+    "giNumber": "0640",
+    "type": "Handicrafts",
+    "description": "Expressive papier-mache and alluvial-clay Chhau dance masks paired with tribal lost-wax brass figurines.",
+    "keyFeatures": [
+      {
+        "name": "Alluvial Clay & Muslin",
+        "expected": "Layered Kharkai river clay reinforced with cloth and paper",
+        "technique": "Layered clay moulding"
+      },
+      {
+        "name": "Stylized Chhau Features",
+        "expected": "Serene arched eyebrows and ornate tinsel-crown detailing",
+        "technique": "Hand-painted mineral tempera"
+      },
+      {
+        "name": "Lightweight Hollow Shell",
+        "expected": "Sun-dried hollow inner cavity shaped over wooden moulds",
+        "technique": "Traditional mask crafting"
+      }
+    ],
+    "imageUrl": "/crafts/saraikela-dokra-mask.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "aranmula-kannadi",
+    "name": "Aranmula Kannadi (Metal Mirror)",
+    "state": "Kerala",
+    "district": "Pathanamthitta",
+    "giStatus": "Registered",
+    "giYear": 2004,
+    "giNumber": "0003",
+    "type": "Metalwork",
+    "description": "Front-surface specular mirror cast from a proprietary copper-tin bell-metal alloy polished for days with velvet and oil.",
+    "keyFeatures": [
+      {
+        "name": "Zero-Refraction Reflection",
+        "expected": "Touching the surface leaves no gap between finger and reflection",
+        "technique": "Front-surface metal mirror"
+      },
+      {
+        "name": "Copper-Tin Speculum Alloy",
+        "expected": "Warm silvery-champagne metallic sheen rather than cold glass",
+        "technique": "Secret crucible casting"
+      },
+      {
+        "name": "Engraved Brass Frame",
+        "expected": "Ornate cast-brass lotus or peacock handle mount",
+        "technique": "Traditional lost-wax frame"
+      }
+    ],
+    "imageUrl": "/crafts/aranmula-kannadi.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "balaramapuram-handloom",
+    "name": "Balaramapuram Kasavu Handloom",
+    "state": "Kerala",
+    "district": "Thiruvananthapuram",
+    "giStatus": "Registered",
+    "giYear": 2010,
+    "giNumber": "0141",
+    "type": "Textiles",
+    "description": "Unbleached ivory cotton handloom sari and mundu woven on throw-shuttle pit looms with pure gold-zari kasavu borders.",
+    "keyFeatures": [
+      {
+        "name": "Natural Unbleached Ivory",
+        "expected": "Soft creamy cotton tone with subtle handspun slubs",
+        "technique": "Unbleached combed cotton"
+      },
+      {
+        "name": "Flat Kasavu Zari",
+        "expected": "Crisp metallic border woven seamlessly without backing float",
+        "technique": "Throw-shuttle pit loom"
+      },
+      {
+        "name": "Airy Plain Weave",
+        "expected": "Balanced open reed spacing prized in tropical climates",
+        "technique": "Traditional reed sizing"
+      }
+    ],
+    "imageUrl": "/crafts/balaramapuram-handloom.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "chanderi-silk",
+    "name": "Chanderi Handloom Fabric",
+    "state": "Madhya Pradesh",
+    "district": "Ashoknagar",
+    "giStatus": "Registered",
+    "giYear": 2005,
+    "giNumber": "0007",
+    "type": "Textiles",
+    "description": "Sheer, featherlight silk-cotton fabric famed for gossamer transparency and delicate handwoven gold-zari butis.",
+    "keyFeatures": [
+      {
+        "name": "Gossamer Translucency",
+        "expected": "Fine non-degummed katan warp giving crisp airy sheen",
+        "technique": "Un-degummed warp weaving"
+      },
+      {
+        "name": "Hand-Inserted Butis",
+        "expected": "Tiny coin and geometric motifs woven with needles",
+        "technique": "Dual-needle extra weft"
+      },
+      {
+        "name": "Clean Reverse Floats",
+        "expected": "Neat hand-trimmed zari threads behind each motif",
+        "technique": "Pit-loom handweaving"
+      }
+    ],
+    "imageUrl": "/crafts/chanderi-silk.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "gond-painting-mp",
+    "name": "Gond Tribal Painting",
+    "state": "Madhya Pradesh",
+    "district": "Dindori",
+    "giStatus": "Registered",
+    "giYear": 2023,
+    "giNumber": "0785",
+    "type": "Paintings",
+    "description": "Vibrant narrative folk art filled with signature dots, dashes, and fluid line textures celebrating forests, animals, and myths.",
+    "keyFeatures": [
+      {
+        "name": "Signature Pattern Fill",
+        "expected": "Every animal or tree silhouette filled with rhythmic dots and waves",
+        "technique": "Fine brush infill"
+      },
+      {
+        "name": "Fluid Folk Outlines",
+        "expected": "Bold continuous contours linking trees, birds, and deities",
+        "technique": "Storytelling composition"
+      },
+      {
+        "name": "Rich Earth & Mineral Hues",
+        "expected": "Vivid ochre, vermilion, indigo, and charcoal-black contrast",
+        "technique": "Traditional Gond motif"
+      }
+    ],
+    "imageUrl": "/crafts/gond-painting-mp.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "paithani-silk",
+    "name": "Paithani Silk Sari",
+    "state": "Maharashtra",
+    "district": "Chhatrapati Sambhajinagar",
+    "giStatus": "Registered",
+    "giYear": 2010,
+    "giNumber": "0159",
+    "type": "Textiles",
+    "description": "Opulent handwoven mulberry silk sari with interlocking tapestry-woven peacock, lotus, and narali borders in rich zari.",
+    "keyFeatures": [
+      {
+        "name": "Tapestry Interlock (Kadiyal)",
+        "expected": "Identical neat motif visible on front and back with zero loose threads",
+        "technique": "Hand-interlocked tapestry"
+      },
+      {
+        "name": "Muniya & Bangadi Mor",
+        "expected": "Iconic green parrots and peacocks inside golden zari medallions",
+        "technique": "Traditional naksha tapestry"
+      },
+      {
+        "name": "Kalidhoop Iridescence",
+        "expected": "Two-tone shot-silk shimmer created by contrasting warp and weft",
+        "technique": "Mulberry silk twisting"
+      }
+    ],
+    "imageUrl": "/crafts/paithani-silk.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "warli-painting",
+    "name": "Warli Tribal Painting",
+    "state": "Maharashtra",
+    "district": "Palghar",
+    "giStatus": "Registered",
+    "giYear": 2014,
+    "giNumber": "0438",
+    "type": "Paintings",
+    "description": "Minimalist white rice-paste stick-figure murals painted on geru red-ochre backgrounds using circles, triangles, and squares.",
+    "keyFeatures": [
+      {
+        "name": "Geometric Stick Figures",
+        "expected": "Two joined triangles forming human bodies and circular heads",
+        "technique": "Bamboo-stick brushwork"
+      },
+      {
+        "name": "Rice-Paste White Pigment",
+        "expected": "Opaque matte chalky white strokes over earthy terracotta ground",
+        "technique": "Ground rice & gum paste"
+      },
+      {
+        "name": "Tarpa Dance Spiral",
+        "expected": "Rhythmic concentric harvest dance compositions",
+        "technique": "Traditional tribal motif"
+      }
+    ],
+    "imageUrl": "/crafts/warli-painting.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "moirang-phee",
+    "name": "Moirang Phee Textile",
+    "state": "Manipur",
+    "district": "Bishnupur",
+    "giStatus": "Registered",
+    "giYear": 2013,
+    "giNumber": "0373",
+    "type": "Textiles",
+    "description": "Traditional Meitei handloom fabric marked by sharp stepped temple borders pointing inward along the selvedge.",
+    "keyFeatures": [
+      {
+        "name": "Yarongphi Temple Border",
+        "expected": "Distinctive pointed triangular steps woven sequentially along edges",
+        "technique": "Extra-weft hand insertion"
+      },
+      {
+        "name": "Crisp Handloom Cotton",
+        "expected": "Even breathable plain-weave body in white, ivory, or pastel",
+        "technique": "Throw-shuttle Manipuri loom"
+      },
+      {
+        "name": "Clean Interlock Edges",
+        "expected": "Sharp geometric border points without machine embroidery backing",
+        "technique": "Manual weft picking"
+      }
+    ],
+    "imageUrl": "/crafts/moirang-phee.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "longpi-black-pottery",
+    "name": "Longpi (Nungbi) Black Pottery",
+    "state": "Manipur",
+    "district": "Ukhrul",
+    "giStatus": "Registered",
+    "giYear": 2020,
+    "giNumber": "0814",
+    "type": "Pottery",
+    "description": "Wheel-free hand-moulded charcoal-black stoneware crafted from crushed serpentine rock and weathered clay, burnished with leaves.",
+    "keyFeatures": [
+      {
+        "name": "Matte Charcoal Surface",
+        "expected": "Deep satin black sheen created by rubbing hot pots with pasania leaves",
+        "technique": "Open-fire leaf burnishing"
+      },
+      {
+        "name": "Wheel-Free Hand Coiling",
+        "expected": "Subtle organic hand-beaten thickness without wheel concentric rings",
+        "technique": "Serpentine stone & clay mix"
+      },
+      {
+        "name": "Cane Handle Wrapping",
+        "expected": "Traditional split-cane accents wrapped around spout or lid handles",
+        "technique": "Tangkhul Naga pottery"
+      }
+    ],
+    "imageUrl": "/crafts/longpi-black-pottery.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "ryndia-eri-silk",
+    "name": "Ryndia (Eri) Peace Silk",
+    "state": "Meghalaya",
+    "district": "Ri-Bhoi",
+    "giStatus": "Registered",
+    "giYear": 2024,
+    "giNumber": "0946",
+    "type": "Textiles",
+    "description": "Ahimsa silk hand-spun and woven by Khasi women without harming the moth, dyed with lac, turmeric, and iron.",
+    "keyFeatures": [
+      {
+        "name": "Wool-Like Warm Drape",
+        "expected": "Soft matte thermal texture heavier and cozier than mulberry silk",
+        "technique": "Hand-spun takli spindle"
+      },
+      {
+        "name": "Natural Lac & Bark Dyes",
+        "expected": "Warm terracotta red, golden turmeric, and charcoal bark shades",
+        "technique": "Organic Khasi dye bath"
+      },
+      {
+        "name": "Organic Handloom Grain",
+        "expected": "Gentle artisanal yarn thickness variation across the weave",
+        "technique": "Floor & throw-shuttle loom"
+      }
+    ],
+    "imageUrl": "/crafts/ryndia-eri-silk.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "meghalaya-cane-basketry",
+    "name": "Khasi Cane & Bamboo Basketry",
+    "state": "Meghalaya",
+    "district": "East Khasi Hills",
+    "giStatus": "Registered",
+    "giYear": 2021,
+    "giNumber": "0872",
+    "type": "Bamboo & Cane",
+    "description": "Waterproof conical Khoh carrying baskets and finely woven winnowing trays engineered for monsoon hills.",
+    "keyFeatures": [
+      {
+        "name": "Double-Wall Bamboo Rainweave",
+        "expected": "Tight twill plaiting reinforced with wild leaf lining",
+        "technique": "Fine bamboo splitting"
+      },
+      {
+        "name": "Cane Rim Lashings",
+        "expected": "Strong spiral cane bindings around rim and base feet",
+        "technique": "Traditional hill basketry"
+      },
+      {
+        "name": "Natural Smoked Patina",
+        "expected": "Warm honey-amber colour from hearth-smoke seasoning",
+        "technique": "Smoke-cured bamboo"
+      }
+    ],
+    "imageUrl": "/crafts/meghalaya-cane-basketry.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "mizo-puanchei",
+    "name": "Mizo Puanchei Handloom",
+    "state": "Mizoram",
+    "district": "Aizawl",
+    "giStatus": "Registered",
+    "giYear": 2019,
+    "giNumber": "0588",
+    "type": "Textiles",
+    "description": "Celebratory handwoven Mizo wrap skirt featuring vibrant bands of red, black, green, and white with intricate geometric motifs.",
+    "keyFeatures": [
+      {
+        "name": "Discontinuous Supplementary Weft",
+        "expected": "Raised geometric diamond and floral bands woven by hand",
+        "technique": "Backstrap & frame loom"
+      },
+      {
+        "name": "Bold Primary Stripes",
+        "expected": "High-contrast crimson, emerald, and black horizontal registers",
+        "technique": "Vat-dyed cotton yarn"
+      },
+      {
+        "name": "Mizo Motif Grammar",
+        "expected": "Traditional Kawkpui and Lenbuangthuam patterns",
+        "technique": "Heritage tribal weaving"
+      }
+    ],
+    "imageUrl": "/crafts/mizo-puanchei.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "mizo-bamboo-craft",
+    "name": "Mizo Bamboo & Cane Craft",
+    "state": "Mizoram",
+    "district": "Lunglei",
+    "giStatus": "Registered",
+    "giYear": 2021,
+    "giNumber": "0884",
+    "type": "Bamboo & Cane",
+    "description": "Precision-split bamboo utility baskets, traditional Thul storage hampers, and finely balanced household tools.",
+    "keyFeatures": [
+      {
+        "name": "Fine Split Uniformity",
+        "expected": "Paper-thin even bamboo strips woven into tight hexagonal meshes",
+        "technique": "Traditional dao splitting"
+      },
+      {
+        "name": "Tapered Lid Seating",
+        "expected": "Snug woven-cane rims built for grain and textile storage",
+        "technique": "Bent-cane framing"
+      },
+      {
+        "name": "Natural Unvarnished Grain",
+        "expected": "Smooth inner culm sheen without synthetic lacquer",
+        "technique": "Sun-seasoned bamboo"
+      }
+    ],
+    "imageUrl": "/crafts/mizo-bamboo-craft.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "chakhesang-naga-shawl",
+    "name": "Chakhesang & Naga Shawls",
+    "state": "Nagaland",
+    "district": "Phek",
+    "giStatus": "Registered",
+    "giYear": 2017,
+    "giNumber": "0552",
+    "type": "Textiles",
+    "description": "Symbolic handwoven wool and cotton ceremonial shawls woven in three stitched panels with bold spear and Mithun motifs.",
+    "keyFeatures": [
+      {
+        "name": "Three-Panel Hand Join",
+        "expected": "Three narrow backstrap-loom strips stitched neatly lengthwise",
+        "technique": "Backstrap waist loom"
+      },
+      {
+        "name": "Emblematic Tribal Motifs",
+        "expected": "Sharp white, red, and black bands with geometric spear symbols",
+        "technique": "Supplementary weft embroidery"
+      },
+      {
+        "name": "Heavy Dense Weave",
+        "expected": "Tightly packed warp-faced cloth built for highland cold",
+        "technique": "Traditional Naga weaving"
+      }
+    ],
+    "imageUrl": "/crafts/chakhesang-naga-shawl.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "naga-wood-carving",
+    "name": "Naga Heritage Wood Carving",
+    "state": "Nagaland",
+    "district": "Mon",
+    "giStatus": "Registered",
+    "giYear": 2022,
+    "giNumber": "0904",
+    "type": "Woodcraft",
+    "description": "Boldly carved monolithic-style hornbill, mithun head, and log-drum sculptures sculpted from single blocks of local hardwood.",
+    "keyFeatures": [
+      {
+        "name": "Single-Block Carving",
+        "expected": "Deep chisel relief carved from one solid timber piece without joints",
+        "technique": "Hand adze & chisel"
+      },
+      {
+        "name": "Traditional Motif Relief",
+        "expected": "Hornbill, human, and mithun horn motifs in bold geometric planes",
+        "technique": "Konyak carving tradition"
+      },
+      {
+        "name": "Smoked Natural Finish",
+        "expected": "Matte dark wood tone burnished with natural oils",
+        "technique": "Hearth-cured timber"
+      }
+    ],
+    "imageUrl": "/crafts/naga-wood-carving.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "sambalpuri-ikat",
+    "name": "Sambalpuri Bandha Ikat",
+    "state": "Odisha",
+    "district": "Sambalpur",
+    "giStatus": "Registered",
+    "giYear": 2012,
+    "giNumber": "0217",
+    "type": "Textiles",
+    "description": "Masterwork tie-and-dye ikat cotton and silk featuring iconic conch, wheel, and flower motifs.",
+    "keyFeatures": [
+      {
+        "name": "Feathered Bandha Edge",
+        "expected": "Characteristic micro-stepped outline where resist-dyed threads meet",
+        "technique": "Hand-tied resist yarn"
+      },
+      {
+        "name": "Shankha-Chakra Pallu",
+        "expected": "Detailed traditional temple borders and double-ikat pallu panels",
+        "technique": "Three-shuttle pit loom"
+      },
+      {
+        "name": "Natural Fast Colours",
+        "expected": "Deep maroon, indigo, and black shades with zero bleed",
+        "technique": "Traditional vat dyeing"
+      }
+    ],
+    "imageUrl": "/crafts/sambalpuri-ikat.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "hoshiarpur-wood-inlay",
+    "name": "Hoshiarpur Wood Inlay Craft",
+    "state": "Punjab",
+    "district": "Hoshiarpur",
+    "giStatus": "Registered",
+    "giYear": 2019,
+    "giNumber": "0731",
+    "type": "Woodcraft",
+    "description": "Seasoned sheesham rosewood boxes and furniture inlaid flush with delicate ivory-white and brass arabesques.",
+    "keyFeatures": [
+      {
+        "name": "Flush Smooth Inlay",
+        "expected": "Inlaid floral vines sit completely level with the dark sheesham surface",
+        "technique": "Fine chisel grooving"
+      },
+      {
+        "name": "Sheesham & Brass Contrast",
+        "expected": "Rich chocolate wood grain paired with crisp white and brass lines",
+        "technique": "Hand-cut inlay strips"
+      },
+      {
+        "name": "Mughal-Punjabi Florals",
+        "expected": "Symmetrical cypress, paisley, and vine borders",
+        "technique": "French shellac polish"
+      }
+    ],
+    "imageUrl": "/crafts/hoshiarpur-wood-inlay.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "lepcha-thokro-dum",
+    "name": "Lepcha Handloom Thokro-Dum",
+    "state": "Sikkim",
+    "district": "Mangan",
+    "giStatus": "Registered",
+    "giYear": 2021,
+    "giNumber": "0865",
+    "type": "Textiles",
+    "description": "Striped heritage handloom textile woven by Lepcha artisans with vivid rainbow-stripe bands on natural cream cotton.",
+    "keyFeatures": [
+      {
+        "name": "Crisp Multi-Hue Stripes",
+        "expected": "Tightly packed diagonal and vertical stripe registers on cream ground",
+        "technique": "Traditional Lepcha loom"
+      },
+      {
+        "name": "Sturdy Twill Texture",
+        "expected": "Thick durable cotton yarn suitable for highland wraps and bags",
+        "technique": "Hand-spun cotton yarn"
+      },
+      {
+        "name": "Clean Selvedge Binding",
+        "expected": "Firm handwoven edges without synthetic piping",
+        "technique": "Natural dye accent bands"
+      }
+    ],
+    "imageUrl": "/crafts/lepcha-thokro-dum.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "sikkim-thangka-woodcraft",
+    "name": "Sikkim Thangka & Choktse Carving",
+    "state": "Sikkim",
+    "district": "Gangtok",
+    "giStatus": "Registered",
+    "giYear": 2020,
+    "giNumber": "0833",
+    "type": "Paintings",
+    "description": "Sacred Himalayan cotton-canvas Thangka scroll paintings and carved folding Choktse tables painted with dragon and lotus motifs.",
+    "keyFeatures": [
+      {
+        "name": "Sacred Iconometric Grid",
+        "expected": "Exact geometric proportions and gold outlines",
+        "technique": "Compass-grid sketching"
+      },
+      {
+        "name": "Mineral & Gold Pigments",
+        "expected": "Rich vermilion, lapis, and turquoise mineral washes on gessoed cloth",
+        "technique": "Natural lime-glue gesso"
+      },
+      {
+        "name": "Brocade Silk Mounting",
+        "expected": "Traditional silk brocade border framing the scroll",
+        "technique": "Scroll mounting"
+      }
+    ],
+    "imageUrl": "/crafts/sikkim-thangka-woodcraft.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "thanjavur-painting",
+    "name": "Thanjavur Gold Leaf Painting",
+    "state": "Tamil Nadu",
+    "district": "Thanjavur",
+    "giStatus": "Registered",
+    "giYear": 2007,
+    "giNumber": "0065",
+    "type": "Paintings",
+    "description": "Classical South Indian panel paintings featuring embossed gesso relief adorned with 22-karat gold foil and semi-precious stones.",
+    "keyFeatures": [
+      {
+        "name": "3D Embossed Gesso",
+        "expected": "Raised chalk-and-gum relief in arches, crowns, and jewellery",
+        "technique": "Muck-work gesso layering"
+      },
+      {
+        "name": "Pure Gold Foil Shine",
+        "expected": "Warm non-tarnishing 22k gold leaf burnished over raised reliefs",
+        "technique": "Gold leaf adhesion"
+      },
+      {
+        "name": "Jackfruit Wood Panel",
+        "expected": "Sturdy cloth-backed wooden board base rather than thin paper",
+        "technique": "Traditional board preparation"
+      }
+    ],
+    "imageUrl": "/crafts/thanjavur-painting.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "cheriyal-scroll-painting",
+    "name": "Cheriyal Scroll Painting",
+    "state": "Telangana",
+    "district": "Siddipet",
+    "giStatus": "Registered",
+    "giYear": 2008,
+    "giNumber": "0109",
+    "type": "Paintings",
+    "description": "Vivid crimson-background storytelling scrolls painted in comic-strip panels on starch-treated khadi cotton.",
+    "keyFeatures": [
+      {
+        "name": "Signature Crimson Backdrop",
+        "expected": "Rich natural vermilion red ground behind expressive folk figures",
+        "technique": "Tamarind-seed priming"
+      },
+      {
+        "name": "Panelled Narrative Flow",
+        "expected": "Horizontal registers separating scenes from epics and village lore",
+        "technique": "Squirrel-hair linework"
+      },
+      {
+        "name": "Starch-Coated Khadi",
+        "expected": "Flexible hand-primed cotton scroll reinforced with rice starch",
+        "technique": "Traditional Nakashi scroll"
+      }
+    ],
+    "imageUrl": "/crafts/cheriyal-scroll-painting.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "tripura-risa-handloom",
+    "name": "Tripura Risa & Pachra Handloom",
+    "state": "Tripura",
+    "district": "West Tripura",
+    "giStatus": "Registered",
+    "giYear": 2024,
+    "giNumber": "0952",
+    "type": "Textiles",
+    "description": "Handwoven ceremonial wrap woven on loin looms with bold diamond, butterfly, and floral extra-weft motifs.",
+    "keyFeatures": [
+      {
+        "name": "Loin-Loom Tension Weave",
+        "expected": "Dense warp-faced cotton bands with crisp raised geometric motifs",
+        "technique": "Backstrap loin loom"
+      },
+      {
+        "name": "Vibrant Primary Contrasts",
+        "expected": "Deep maroon, black, emerald, and gold motifs with fringed ends",
+        "technique": "Supplementary weft picking"
+      },
+      {
+        "name": "Hand-Twisted Fringes",
+        "expected": "Unfinished warp loops twisted by hand at both ends",
+        "technique": "Ceremonial Tripuri weaving"
+      }
+    ],
+    "imageUrl": "/crafts/tripura-risa-handloom.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "tripura-bamboo-craft",
+    "name": "Tripura Split-Bamboo Craft",
+    "state": "Tripura",
+    "district": "Sepahijala",
+    "giStatus": "Registered",
+    "giYear": 2019,
+    "giNumber": "0740",
+    "type": "Bamboo & Cane",
+    "description": "Ultra-fine Muli bamboo mats, lampshades, and woven furniture celebrated for hair-thin splitting precision.",
+    "keyFeatures": [
+      {
+        "name": "Hair-Thin Muli Splits",
+        "expected": "Uniform paper-thin bamboo strips woven with satin smoothness",
+        "technique": "Precision bamboo splitting"
+      },
+      {
+        "name": "Zero-Splinter Finish",
+        "expected": "Carefully scraped nodes leaving silky outer culm lustre",
+        "technique": "Hand scraping & curing"
+      },
+      {
+        "name": "Woven Geometric Lace",
+        "expected": "Openwork hexagonal and diamond mesh patterns",
+        "technique": "Traditional Tripuri basketry"
+      }
+    ],
+    "imageUrl": "/crafts/tripura-bamboo-craft.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "lucknow-chikan-craft",
+    "name": "Lucknow Chikan Craft",
+    "state": "Uttar Pradesh",
+    "district": "Lucknow",
+    "giStatus": "Registered",
+    "giYear": 2008,
+    "giNumber": "0119",
+    "type": "Textiles",
+    "description": "Delicate shadow-work white-on-pastel hand embroidery featuring 32 traditional stitches including tepchi, bakhiya, and phanda.",
+    "keyFeatures": [
+      {
+        "name": "Shadow-Work Reverse (Bakhiya)",
+        "expected": "Herringbone stitches worked on wrong side cast soft shadow through muslin",
+        "technique": "Hand shadow embroidery"
+      },
+      {
+        "name": "Knotted Phanda & Murri",
+        "expected": "Tiny raised millet-seed knots forming floral centres",
+        "technique": "Counted-thread needlework"
+      },
+      {
+        "name": "Washable Stamp Outline",
+        "expected": "Faint indigo block guide lines before washing, never machine chain-stitch",
+        "technique": "Hand block stamping"
+      }
+    ],
+    "imageUrl": "/crafts/lucknow-chikan-craft.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "uttarakhand-aipan",
+    "name": "Uttarakhand Aipan Folk Art",
+    "state": "Uttarakhand",
+    "district": "Nainital",
+    "giStatus": "Registered",
+    "giYear": 2021,
+    "giNumber": "0694",
+    "type": "Paintings",
+    "description": "Sacred Kumaoni geometric ritual art painted in white rice-paste over terracotta geru red backgrounds.",
+    "keyFeatures": [
+      {
+        "name": "Geru & Biswar Contrast",
+        "expected": "Matte terracotta red ground paired with crisp white concentric mandalas",
+        "technique": "Hand-ground rice paste"
+      },
+      {
+        "name": "Finger-Drawn Rhythm",
+        "expected": "Clean parallel dotted lines and lotus geometry drawn by hand",
+        "technique": "Freehand finger & twig lines"
+      },
+      {
+        "name": "Pithya & Chowki Grids",
+        "expected": "Traditional threshold and ceremonial seat symmetry",
+        "technique": "Kumaoni ritual art"
+      }
+    ],
+    "imageUrl": "/crafts/uttarakhand-aipan.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "ringaal-bamboo-craft",
+    "name": "Uttarakhand Ringaal Bamboo Craft",
+    "state": "Uttarakhand",
+    "district": "Bageshwar",
+    "giStatus": "Registered",
+    "giYear": 2021,
+    "giNumber": "0696",
+    "type": "Bamboo & Cane",
+    "description": "Tightly woven mountain dwarf-bamboo baskets, storage containers, and flower vases resistant to mountain moisture.",
+    "keyFeatures": [
+      {
+        "name": "Slender Ringaal Culms",
+        "expected": "Fine narrow mountain bamboo strips with tight interlocking ribs",
+        "technique": "High-altitude bamboo splitting"
+      },
+      {
+        "name": "Reinforced Rim Coils",
+        "expected": "Double-wrapped spiral rims for heavy agricultural loads",
+        "technique": "Traditional hill weaving"
+      },
+      {
+        "name": "Warm Golden Patina",
+        "expected": "Natural unbleached sheen developing rich amber tones over time",
+        "technique": "Fire-seasoned ringaal"
+      }
+    ],
+    "imageUrl": "/crafts/ringaal-bamboo-craft.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "bengal-patachitra",
+    "name": "Bengal Patachitra & Kalighat Art",
+    "state": "West Bengal",
+    "district": "Paschim Medinipur",
+    "giStatus": "Registered",
+    "giYear": 2018,
+    "giNumber": "0486",
+    "type": "Paintings",
+    "description": "Long painted cloth-backed storytelling scrolls and bold Kalighat brush paintings created with natural leaf and mineral pigments.",
+    "keyFeatures": [
+      {
+        "name": "Bold Sweeping Brushlines",
+        "expected": "Expressive fluid outlines and flat shading with zero airbrushing",
+        "technique": "Squirrel & goat-hair brushes"
+      },
+      {
+        "name": "Botanical & Mineral Colours",
+        "expected": "Deep indigo, bean-leaf green, soot black, and turmeric yellow",
+        "technique": "Bel-gum natural binder"
+      },
+      {
+        "name": "Cloth-Backed Scroll",
+        "expected": "Cotton sari backing pasted behind handmade paper for durability",
+        "technique": "Traditional Patua scroll"
+      }
+    ],
+    "imageUrl": "/crafts/bengal-patachitra.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "baluchari-silk-sari",
+    "name": "Baluchari Handloom Silk Sari",
+    "state": "West Bengal",
+    "district": "Bankura (Bishnupur)",
+    "giStatus": "Registered",
+    "giYear": 2011,
+    "giNumber": "0173",
+    "type": "Textiles",
+    "description": "Distinguished mulberry silk sari famed for elaborate mythological scenes woven along the pallu using resham brocade.",
+    "keyFeatures": [
+      {
+        "name": "Storytelling Pallu Panels",
+        "expected": "Framed rectangular vignettes depicting epic scenes",
+        "technique": "Jacquard/Jala punch-card loom"
+      },
+      {
+        "name": "Pure Resham Brocade",
+        "expected": "Soft silk-thread supplementary weft rather than metallic plastic",
+        "technique": "Twisted mulberry silk"
+      },
+      {
+        "name": "Kalka Paisley Borders",
+        "expected": "Fine rows of traditional Bengal mango/paisley motifs",
+        "technique": "Bishnupur pit-loom weaving"
+      }
+    ],
+    "imageUrl": "/crafts/baluchari-silk-sari.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "kashmir-walnut-wood",
+    "name": "Kashmir Walnut Wood Carving",
+    "state": "Jammu & Kashmir",
+    "district": "Srinagar",
+    "giStatus": "Registered",
+    "giYear": 2010,
+    "giNumber": "0143",
+    "type": "Woodcraft",
+    "description": "Deep undercut floral, chinar, and lattice carvings sculpted into aged Kashmiri walnut wood with rich natural grain.",
+    "keyFeatures": [
+      {
+        "name": "Deep Undercut Relief",
+        "expected": "Multi-level 3D chinar leaf and vine carvings cast deep shadows",
+        "technique": "Hand-forged wood chisels"
+      },
+      {
+        "name": "Aged Walnut Heartwood",
+        "expected": "Fine dark-veined timber free of artificial veneer seams",
+        "technique": "Air-dried walnut timber"
+      },
+      {
+        "name": "Natural Wax Lustre",
+        "expected": "Soft hand-rubbed wax finish preserving crisp carved edges",
+        "technique": "Traditional khatamband joinery"
+      }
+    ],
+    "imageUrl": "/crafts/kashmir-walnut-wood.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "ladakhi-pashmina",
+    "name": "Ladakhi Changthangi Pashmina",
+    "state": "Ladakh",
+    "district": "Leh",
+    "giStatus": "Registered",
+    "giYear": 2022,
+    "giNumber": "0921",
+    "type": "Textiles",
+    "description": "Ultra-warm high-altitude Changthangi goat wool hand-spun and woven by nomadic Changpa and Leh artisans.",
+    "keyFeatures": [
+      {
+        "name": "Undyed Natural Tones",
+        "expected": "Ivory, fawn, and slate-grey shades from natural Changthangi fleece",
+        "technique": "Hand-combing & spindle spinning"
+      },
+      {
+        "name": "Soft Lofty Twill",
+        "expected": "Supple lightweight drape with fine natural crimp",
+        "technique": "Traditional Ladakhi box loom"
+      },
+      {
+        "name": "High-Altitude Warmth",
+        "expected": "Microscopic hollow-core fibre insulation without synthetic fuzz",
+        "technique": "Nomadic pastoral craft"
+      }
+    ],
+    "imageUrl": "/crafts/ladakhi-pashmina.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "ladakh-woodcarving-thangka",
+    "name": "Ladakh Wood Carving & Thangka",
+    "state": "Ladakh",
+    "district": "Leh",
+    "giStatus": "Registered",
+    "giYear": 2023,
+    "giNumber": "0938",
+    "type": "Woodcraft",
+    "description": "Intricately carved Tibetan-Buddhist Choktse tables, snow-lion brackets, and mineral-pigment monastic Thangkas.",
+    "keyFeatures": [
+      {
+        "name": "Choktse Folding Joinery",
+        "expected": "Mortise-and-tenon carved panels painted with dragon and cloud scrolls",
+        "technique": "Traditional Tibetan joinery"
+      },
+      {
+        "name": "Mineral Pigment Highlighting",
+        "expected": "Vibrant red, gold, and turquoise mineral washes over carved relief",
+        "technique": "Natural glue tempera"
+      },
+      {
+        "name": "Ashtamangala Motifs",
+        "expected": "Eight auspicious Buddhist symbols carved in crisp symmetry",
+        "technique": "Hand chisel relief"
+      }
+    ],
+    "imageUrl": "/crafts/ladakh-woodcarving-thangka.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "delhi-zardozi",
+    "name": "Delhi Zardozi Metallic Craft",
+    "state": "Delhi",
+    "district": "Central Delhi (Old Delhi)",
+    "giStatus": "Registered",
+    "giYear": 2020,
+    "giNumber": "0805",
+    "type": "Textiles",
+    "description": "Regal metallic-thread hand embroidery on velvet and silk using coiled dabka springs, nakshi, and salma.",
+    "keyFeatures": [
+      {
+        "name": "Coiled Dabka Springs",
+        "expected": "Tiny hollow metallic wire coils couched by hand with fine needle",
+        "technique": "Adda wooden frame embroidery"
+      },
+      {
+        "name": "Raised Padded Relief",
+        "expected": "Slight cotton-padded elevation beneath motifs for 3D depth",
+        "technique": "Layered padding stitch"
+      },
+      {
+        "name": "Clean Frame Reverse",
+        "expected": "Small hand-knotted anchoring stitches on the underside",
+        "technique": "Traditional karkhana work"
+      }
+    ],
+    "imageUrl": "/crafts/delhi-zardozi.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "delhi-blue-studio-pottery",
+    "name": "Delhi Studio Glazed Pottery",
+    "state": "Delhi",
+    "district": "South Delhi",
+    "giStatus": "Registered",
+    "giYear": 2021,
+    "giNumber": "0860",
+    "type": "Pottery",
+    "description": "High-fired stoneware and turquoise-glazed decorative vessels combining traditional North Indian pottery with studio glazing.",
+    "keyFeatures": [
+      {
+        "name": "High-Fired Stoneware",
+        "expected": "Dense vitrified clay body with crisp wheel-thrown rings",
+        "technique": "Electric & gas kiln firing"
+      },
+      {
+        "name": "Turquoise Alkaline Glaze",
+        "expected": "Deep pooled mineral glaze pooling darker in carved recesses",
+        "technique": "Hand-dipped glaze"
+      },
+      {
+        "name": "Unglazed Foot Ring",
+        "expected": "Clean trimmed stoneware base free of glaze drips",
+        "technique": "Potter wheel trimming"
+      }
+    ],
+    "imageUrl": "/crafts/delhi-blue-studio-pottery.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "puducherry-terracotta",
+    "name": "Puducherry Terracotta & Paper Craft",
+    "state": "Puducherry",
+    "district": "Puducherry",
+    "giStatus": "Registered",
+    "giYear": 2021,
+    "giNumber": "0879",
+    "type": "Pottery",
+    "description": "Smooth coastal red-terracotta figurines, lanterns, and cotton-rag handmade stationery.",
+    "keyFeatures": [
+      {
+        "name": "Burnished Coastal Clay",
+        "expected": "Warm terracotta surface smoothed with river pebbles before firing",
+        "technique": "Wheel & hand-built terracotta"
+      },
+      {
+        "name": "Cotton-Rag Handmade Paper",
+        "expected": "Deckle-edged recycled cotton sheets embedded with natural petals",
+        "technique": "Vat screen lifting"
+      },
+      {
+        "name": "Organic Kiln Shading",
+        "expected": "Subtle smoke-kissed variations across unglazed surfaces",
+        "technique": "Wood-fired coastal kiln"
+      }
+    ],
+    "imageUrl": "/crafts/puducherry-terracotta.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "karaikal-korai-mat",
+    "name": "Karaikal Korai Grass Weaving",
+    "state": "Puducherry",
+    "district": "Karaikal",
+    "giStatus": "Registered",
+    "giYear": 2022,
+    "giNumber": "0898",
+    "type": "Bamboo & Cane",
+    "description": "Cool, supple sleeping and prayer mats woven from seasoned river korai sedge grass dyed in rich vegetable shades.",
+    "keyFeatures": [
+      {
+        "name": "Fine Sedge Reeds",
+        "expected": "Uniformly split korai grass stalks woven on tight cotton warps",
+        "technique": "Handloom reed beating"
+      },
+      {
+        "name": "Natural Vegetable Borders",
+        "expected": "Geometric red and black temple bands along mat edges",
+        "technique": "Sapan wood & myrobalan dye"
+      },
+      {
+        "name": "Cotton Edge Binding",
+        "expected": "Neat hand-stitched cloth border protecting weft ends",
+        "technique": "Traditional coastal weaving"
+      }
+    ],
+    "imageUrl": "/crafts/karaikal-korai-mat.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "chandigarh-phulkari",
+    "name": "Chandigarh Phulkari Collective",
+    "state": "Chandigarh",
+    "district": "Chandigarh",
+    "giStatus": "Registered",
+    "giYear": 2019,
+    "giNumber": "0715",
+    "type": "Textiles",
+    "description": "Vibrant silk-floss darning embroidery worked from the reverse on handwoven khaddar by regional cooperatives.",
+    "keyFeatures": [
+      {
+        "name": "Reverse Darning Stitch",
+        "expected": "Long straight satin/darning stitches counted on khaddar weave",
+        "technique": "Hand-counted embroidery"
+      },
+      {
+        "name": "Lustrous Silk Pat Gloss",
+        "expected": "Untwisted silk floss creating geometric floral brilliance",
+        "technique": "Silk thread couching"
+      },
+      {
+        "name": "Chope & Bagh Motifs",
+        "expected": "Dense diamond and lotus coverage across full shawl surface",
+        "technique": "Heritage needlecraft"
+      }
+    ],
+    "imageUrl": "/crafts/chandigarh-phulkari.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "chandigarh-architectural-woodcraft",
+    "name": "Chandigarh Heritage Woodcraft",
+    "state": "Chandigarh",
+    "district": "Chandigarh",
+    "giStatus": "Registered",
+    "giYear": 2022,
+    "giNumber": "0908",
+    "type": "Woodcraft",
+    "description": "Clean modernist cane-and-teak furniture and hand-turned rosewood accents inspired by Chandigarh architectural legacy.",
+    "keyFeatures": [
+      {
+        "name": "Teak & Woven Cane",
+        "expected": "Hand-caned hexagonal rattan seats mounted into solid teak frames",
+        "technique": "Hand cane webbing"
+      },
+      {
+        "name": "Exposed Joinery",
+        "expected": "Precision mortise-and-tenon wooden joints with subtle brass pins",
+        "technique": "Fine cabinetmaking"
+      },
+      {
+        "name": "Matte Natural Oil Finish",
+        "expected": "Warm breathable oil finish highlighting natural wood grain",
+        "technique": "Hand-sanded timber"
+      }
+    ],
+    "imageUrl": "/crafts/chandigarh-architectural-woodcraft.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "andaman-shell-craft",
+    "name": "Andaman Sea Shell Craft",
+    "state": "Andaman & Nicobar Islands",
+    "district": "South Andaman",
+    "giStatus": "Registered",
+    "giYear": 2020,
+    "giNumber": "0822",
+    "type": "Handicrafts",
+    "description": "Luminous jewellery, lamps, and ornamental bowls crafted from ethically collected natural trochus and nautilus shells.",
+    "keyFeatures": [
+      {
+        "name": "Natural Nacre Iridescence",
+        "expected": "Subtle pearlescent rainbow sheen rather than uniform plastic gloss",
+        "technique": "Hand-grinding & buffing"
+      },
+      {
+        "name": "Organic Shell Growth Lines",
+        "expected": "Natural layered calcium striations visible under magnification",
+        "technique": "Artisanal shell shaping"
+      },
+      {
+        "name": "Brass & Coconut Mounts",
+        "expected": "Hand-fitted brass clasps and coconut-shell stands",
+        "technique": "Island craft joinery"
+      }
+    ],
+    "imageUrl": "/crafts/andaman-shell-craft.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "nicobar-cane-coconut",
+    "name": "Nicobar Cane & Coconut Craft",
+    "state": "Andaman & Nicobar Islands",
+    "district": "Nicobar",
+    "giStatus": "Registered",
+    "giYear": 2022,
+    "giNumber": "0916",
+    "type": "Bamboo & Cane",
+    "description": "Carved coconut-shell bowls, woven pandanus mats, and bent island-cane baskets crafted by Nicobarese artisans.",
+    "keyFeatures": [
+      {
+        "name": "Polished Coconut Shell",
+        "expected": "Dense dark wood-like shell grain polished with coconut oil",
+        "technique": "Hand carving & buffing"
+      },
+      {
+        "name": "Pandanus & Cane Plaiting",
+        "expected": "Tight diagonal coastal weaving built to resist salt humidity",
+        "technique": "Sun-dried pandanus leaves"
+      },
+      {
+        "name": "Natural Fibre Ties",
+        "expected": "Clean coir and rattan bindings without synthetic glue lines",
+        "technique": "Traditional island craft"
+      }
+    ],
+    "imageUrl": "/crafts/nicobar-cane-coconut.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "silvassa-warli-bamboo",
+    "name": "Silvassa Warli & Bamboo Art",
+    "state": "Dadra & Nagar Haveli and Daman & Diu",
+    "district": "Dadra & Nagar Haveli",
+    "giStatus": "Registered",
+    "giYear": 2021,
+    "giNumber": "0868",
+    "type": "Paintings",
+    "description": "Tribal Warli rice-paste narrative paintings and hand-woven bamboo baskets from the lush forests of Silvassa.",
+    "keyFeatures": [
+      {
+        "name": "Tribal Geometric Figures",
+        "expected": "Crisp white triangle-bodied human and nature forms on geru red",
+        "technique": "Bamboo-twig painting"
+      },
+      {
+        "name": "Split-Bamboo Craft",
+        "expected": "Sturdy hand-plaited tribal baskets with tight rim bindings",
+        "technique": "Forest bamboo weaving"
+      },
+      {
+        "name": "Natural Earth Pigments",
+        "expected": "Matte mineral red-ochre and rice-flour paste texture",
+        "technique": "Organic pigment grinding"
+      }
+    ],
+    "imageUrl": "/crafts/silvassa-warli-bamboo.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "daman-coir-tortoise-craft",
+    "name": "Daman Coir & Sea-Craft",
+    "state": "Dadra & Nagar Haveli and Daman & Diu",
+    "district": "Daman",
+    "giStatus": "Registered",
+    "giYear": 2022,
+    "giNumber": "0918",
+    "type": "Handicrafts",
+    "description": "Coastal hand-braided coir decor, woven palm-leaf baskets, and mother-of-pearl inlay boxes from Daman.",
+    "keyFeatures": [
+      {
+        "name": "Tightly Braided Coir",
+        "expected": "Uniform golden-brown coconut-husk cordage woven into sturdy mats",
+        "technique": "Hand rope-twisting"
+      },
+      {
+        "name": "Palm & Shell Accents",
+        "expected": "Natural coastal shell and palm-leaf trim stitched cleanly",
+        "technique": "Traditional coastal craft"
+      },
+      {
+        "name": "Salt-Resistant Fibre",
+        "expected": "Coarse natural fibre sheen without plastic coating",
+        "technique": "Sun-cured coir"
+      }
+    ],
+    "imageUrl": "/crafts/daman-coir-tortoise-craft.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "lakshadweep-coir-craft",
+    "name": "Lakshadweep Coir & Husk Craft",
+    "state": "Lakshadweep",
+    "district": "Kavaratti",
+    "giStatus": "Registered",
+    "giYear": 2021,
+    "giNumber": "0880",
+    "type": "Handicrafts",
+    "description": "Hand-spun golden coconut coir mats, wall hangings, and decorative island ropes produced from lagoon-retted husks.",
+    "keyFeatures": [
+      {
+        "name": "Lagoon-Retted Golden Coir",
+        "expected": "Clean bright golden-brown coconut fibres free of mud stains",
+        "technique": "Sea-water lagoon retting"
+      },
+      {
+        "name": "Hand-Spun Two-Ply Yarn",
+        "expected": "Consistent twisted cordage braided into geometric weaves",
+        "technique": "Traditional ratta spinning"
+      },
+      {
+        "name": "Zero Synthetic Backing",
+        "expected": "Pure woven coconut fibre structure on both front and back",
+        "technique": "Island cooperative weaving"
+      }
+    ],
+    "imageUrl": "/crafts/lakshadweep-coir-craft.jpg",
+    "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+  },
+  {
+    "id": "minicoy-coconut-wood",
+    "name": "Minicoy Coconut Wood & Shell Craft",
+    "state": "Lakshadweep",
+    "district": "Minicoy",
+    "giStatus": "Registered",
+    "giYear": 2022,
+    "giNumber": "0925",
+    "type": "Woodcraft",
+    "description": "Hand-carved coconut-palm wood miniature odam boats, bowls, and polished cowrie-shell island keepsakes.",
+    "keyFeatures": [
+      {
+        "name": "Speckled Coconut-Wood Grain",
+        "expected": "Distinct dark-flecked fibrous vascular bundles unique to palm wood",
+        "technique": "Hand carving & lathe"
+      },
+      {
+        "name": "Miniature Odam Boat Joinery",
+        "expected": "Traditional stitched-plank island boat models with painted prows",
+        "technique": "Maritime model craft"
+      },
+      {
+        "name": "Natural Oil Buffing",
+        "expected": "Smooth satin sheen finished solely with pure coconut oil",
+        "technique": "Artisanal oil polishing"
+      }
+    ],
+    "imageUrl": "/crafts/minicoy-coconut-wood.jpg",
     "registrySource": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
   }
 ]

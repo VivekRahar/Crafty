@@ -1,67 +1,34 @@
 # Crafty
 
-Crafty is a small React website for exploring One District One Product (ODOP) handicrafts and their Geographical Indication (GI) reference details. It includes a browser-side image colour comparison as an educational indicator.
+**Crafty** is a full-stack React, Express, and MongoDB application for exploring India's **One District One Product (ODOP)** handicrafts, checking **Geographical Indication (GI)** records, comparing uploaded craft photos against verified benchmarks, and browsing GI-authorized artisan guilds.
 
-## Live demo
+## Live Demo
 
 Visit Crafty: https://vercel-stage-bice.vercel.app
 
-> The photo check is not an AI model, an authenticity certificate, or a substitute for checking official GI records. It compares average image colour with a simple category palette and cannot verify materials, weave, maker, or origin.
+> Visual and price checks provide educational authenticity indicators and are not a substitute for laboratory material testing or official IP India GI Registry certification.
 
 ## Features
 
-- Browse 23 craft records, including their state, district, description, GI number, and registration year.
-- Search by craft, district, or state; filter by state, district, craft type, and GI tag.
-- Read individual craft pages and practical craft observation tips.
-- Upload a JPG or PNG under 5 MB, select a craft, and compare broad colour cues.
-- Save favourite crafts and scan summaries in browser `localStorage`.
-- Switch between light and dark themes.
-- Try a local demo sign-in form. Account details are stored in this browser and are not protected by a server; do not use a real password.
+- **Blue-Green Left-Sidebar Workspace & Crafty Logo:** Persistent left navigation (`Verify Craft`, `Craft Library`, `Artisan Directory`, `Saved & History`, `Verify Certificate`, `Expert & Admin`).
+- **83 ODOP Crafts & Paintings Across All 36 States & UTs:** Seeded from `src/data/crafts.json` with unique local reference photos (`public/crafts/`) and GI registration details.
+- **Multi-Angle Craft Check:** Upload primary, close-up weave, and GI tag photos, run automatic craft matching, check regional price ranges, and generate printable `CRFT-...` verification certificates.
+- **Artisan Directory & Review Queue:** Browse verified cooperatives, submit guild applications, escalate verification records for specialist review, and manage approvals.
+- **Database Persistence:** Supports **MongoDB Atlas** (`server/models.js`) as well as PostgreSQL (`server/schema.sql`) and local SQLite fallback.
 
-## Built with
+## Run Locally
 
-- React 18 and React Router
-- Vite 6
-- Tailwind CSS 3
-- Zod validation
-- Lucide React icons
-
-## Run locally
-
-```bash
-npm install
-npm run dev
-```
-
-Create a production build with:
-
-```bash
-npm run build
-```
-
-The generated static site is written to `dist/`. The `vercel.json` file rewrites page requests to the React entry point so client-side routes work when deployed.
-
-## Main routes
-
-| Path | Page |
-| --- | --- |
-| `/` | Home and photo colour check |
-| `/library` | Craft catalogue |
-| `/craft/:id` | Craft details |
-| `/about` | Project background and limitations |
-| `/tips` | Craft observation tips |
-| `/account` | Local demo sign-in and registration |
-
-## Project structure
-
-```text
-src/
-  App.jsx                    Page layouts and routes
-  main.jsx                   React entry point and providers
-  index.css                  Tailwind directives and global styles
-  contexts/ThemeContext.jsx  Light/dark theme context
-  data/crafts.json           Craft reference records
-  hooks/useCraftScan.js      Upload validation and colour comparison
-  hooks/useLocalStorage.js   Browser persistence helper
-  schemas/imageUploadSchema.js Zod image-upload rules
-```
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Configure `.env` with `MONGODB_URI` and `JWT_SECRET`.
+3. Terminal 1 — Start backend server:
+   ```bash
+   npm run server
+   ```
+4. Terminal 2 — Start React frontend:
+   ```bash
+   npm run dev
+   ```
+5. Open `http://localhost:5173`.

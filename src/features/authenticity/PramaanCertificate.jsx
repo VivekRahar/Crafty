@@ -25,7 +25,7 @@ export const PramaanCertificate = ({ isOpen, onClose, result }) => {
     <Modal
       isOpen={isOpen}
       onClose={onClose}
-      title="Pramaan Authenticity Certificate"
+      title="Crafty Authenticity Certificate"
       subtitle={`Official Verification Record #${verificationId}`}
       maxWidth="max-w-3xl"
     >
@@ -146,7 +146,7 @@ export const PramaanCertificate = ({ isOpen, onClose, result }) => {
                   DIGITALLY VERIFIED
                 </span>
                 <span className="text-[10px] font-serif font-bold text-amber-800">
-                  Pramaan Engine v1.0
+                  Crafty Engine v1.0
                 </span>
               </div>
             </div>

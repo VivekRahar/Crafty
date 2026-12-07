@@ -18,7 +18,7 @@ export const Footer = ({ onTabChange }) => {
               </div>
               <div>
                 <span className="text-xl font-bold font-serif text-white tracking-tight">
-                  Pramaan
+                  Crafty
                 </span>
                 <p className="text-xs text-stone-400">
                   AI-Based Handicraft Authenticity Assistant for ODOP
@@ -141,7 +141,7 @@ export const Footer = ({ onTabChange }) => {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-stone-800 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-4">
-          <p>© {new Date().getFullYear()} Pramaan — Dedicated to the Traditional Artisans of India.</p>
+          <p>© {new Date().getFullYear()} Crafty — Dedicated to the Traditional Artisans of India.</p>
           <div className="flex items-center gap-1 text-stone-400">
             <span>Built with React 18, Vite & Tailwind CSS</span>
           </div>

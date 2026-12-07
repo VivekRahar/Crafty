@@ -1,7 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
-  <circle cx="50" cy="50" r="46" fill="#c85e34" stroke="#a64929" stroke-width="4"/>
-  <circle cx="50" cy="50" r="38" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="3 3"/>
-  <path d="M50 20 L58 38 L78 40 L62 54 L68 74 L50 63 L32 74 L38 54 L22 40 L42 38 Z" fill="#fff" opacity="0.95"/>
-  <circle cx="50" cy="48" r="8" fill="#1e1b4b"/>
-  <path d="M46 48 L49 51 L55 45" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="craftyBg" x1="10" y1="10" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f4c68"/>
+      <stop offset="52%" stop-color="#0e4f4b"/>
+      <stop offset="100%" stop-color="#0a332b"/>
+    </linearGradient>
+    <linearGradient id="craftyGold" x1="25" y1="20" x2="95" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f6d57a"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="28" fill="url(#craftyBg)" stroke="#2aa89b" stroke-width="3"/>
+  <circle cx="60" cy="60" r="42" stroke="url(#craftyGold)" stroke-width="1.75" stroke-dasharray="4 4" opacity="0.85"/>
+  <path d="M60 22C68 35 76 42 94 46C78 55 74 66 76 86C65 76 55 76 44 86C46 66 42 55 26 46C44 42 52 35 60 22Z" fill="#08242c" stroke="#f2be66" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M60 36L78 57L60 78L42 57L60 36Z" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round" opacity="0.9"/>
+  <circle cx="60" cy="57" r="11" fill="#0d3b3e" stroke="#2dd4bf" stroke-width="2"/>
+  <path d="M54.5 57.2L58.4 61.1L66 53.3" stroke="#f2be66" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -3,83 +3,67 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    color-scheme: dark;
+  }
+
   body {
-    @apply bg-[#f7f5ef] text-slate-900 font-sans min-h-screen antialiased;
+    @apply bg-[#06161d] text-[#e7f4f6] font-sans min-h-screen antialiased;
   }
 }
 
-.student-shell {
-  background-image: linear-gradient(rgba(120, 100, 65, .035) 1px, transparent 1px);
-  background-size: 100% 28px;
+.crafty-grid-bg {
+  background-color: #06161d;
+  background-image:
+    radial-gradient(circle at 16% 12%, rgba(14, 165, 233, 0.18), transparent 44%),
+    radial-gradient(circle at 84% 16%, rgba(16, 185, 129, 0.18), transparent 42%),
+    radial-gradient(circle at 50% 88%, rgba(20, 184, 166, 0.12), transparent 45%),
+    linear-gradient(rgba(56, 189, 248, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(45, 212, 191, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 36px 36px, 36px 36px;
 }
-.student-shell header { border-bottom: 1px dashed #c9c3b2; }
-.student-hero {
-  background-image: linear-gradient(transparent 96%, rgba(94, 70, 25, .07) 97%);
-  background-size: 100% 28px;
-}
-.student-photo { transform: rotate(1deg); }
-.student-about { background: #eee7f0; }
-.student-card { box-shadow: 3px 4px 0 #d8d1bf; }
-.student-card:hover { transform: translateY(-2px); box-shadow: 4px 5px 0 #d8d1bf; }
-.student-shell [class*="rounded-[28px]"] { border-radius: 14px !important; }
 
-/* Custom craft scrollbar */
+.crafty-card {
+  background: linear-gradient(155deg, rgba(12, 40, 50, 0.96), rgba(9, 34, 34, 0.98));
+  border: 1px solid rgba(45, 175, 168, 0.28);
+  box-shadow: 0 12px 32px -14px rgba(0, 0, 0, 0.65);
+}
+
+.crafty-card:hover {
+  border-color: rgba(56, 189, 248, 0.45);
+}
+
+/* Blue-green custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #f1ede6;
+  background: #051218;
 }
 ::-webkit-scrollbar-thumb {
-  background: #d4a373;
+  background: #17525c;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #bc6c25;
+  background: #1e7075;
 }
 
-/* Contrast and input surfaces for the saved dark theme. */
-.dark { color-scheme: dark; }
-.dark.student-shell { background-image: none; }
-.dark .bg-white { background-color: #1c2a26 !important; }
-.dark article, .dark section > .bg-white { border-color: #35453f; }
-.dark input, .dark select { background-color: #1c2a26; color: #edf1e9; border-color: #45554f; }
-.dark input::placeholder { color: #aab5ae; }
-.dark .bg-\[\#f4f2ea\], .dark .bg-\[\#f5f2eb\], .dark .bg-\[\#eae8de\], .dark .bg-\[\#f8f8f4\] { background-color: #24332e !important; }
-.dark p, .dark h1, .dark h2, .dark h3, .dark h4, .dark label { color: inherit; }
-button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid #c66b4e; outline-offset: 3px; }
-
-/* Custom pattern overlay */
-.bg-mandala {
-  background-color: #faf6f0;
-  background-image: radial-gradient(#d97706 0.6px, transparent 0.6px), radial-gradient(#ea580c 0.6px, #faf6f0 0.6px);
-  background-size: 24px 24px;
-  background-position: 0 0, 12px 12px;
-  background-opacity: 0.05;
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
 }
 
-/* Glassmorphism */
-.glass-panel {
-  background: rgba(255, 255, 255, 0.88);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(229, 231, 235, 0.7);
-}
-
-.glass-dark {
-  background: rgba(18, 19, 26, 0.92);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-/* Print styling for certificate */
 @media print {
   body * {
     visibility: hidden;
   }
-  #printable-certificate, #printable-certificate * {
+  #printable-certificate,
+  #printable-certificate * {
     visibility: visible;
   }
   #printable-certificate {
@@ -87,5 +71,7 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
     left: 0;
     top: 0;
     width: 100%;
+    background: #ffffff !important;
+    color: #0f172a !important;
   }
 }

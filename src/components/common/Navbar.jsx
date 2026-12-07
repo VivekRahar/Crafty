@@ -56,7 +56,7 @@ export const Navbar = ({ activeTab, onTabChange }) => {
             <div>
               <div className="flex items-center gap-2">
                 <span className="text-2xl font-black font-serif tracking-tight text-slate-900 group-hover:text-orange-700 transition-colors">
-                  Pramaan
+                  Crafty
                 </span>
                 <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-orange-100 text-orange-800 border border-orange-200">
                   ODOP AI
