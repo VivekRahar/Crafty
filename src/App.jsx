@@ -28,7 +28,7 @@ import { craftyApi, getAuthToken, resolveAssetUrl, setAuthToken } from './servic
 import { SidebarLayout } from './components/layout/SidebarLayout';
 import { CraftyLogo } from './components/common/CraftyLogo';
 import { CraftyCertificateModal } from './components/authenticity/CraftyCertificateModal';
-import { ArtisansDirectoryPage, AdminExpertPage } from './pages/CommunityViews';
+import { ArtisansDirectoryPage, AdminExpertPage } from './views/CommunityViews';
 
 const normalizeFallbackCrafts = (records) =>
   records.map((record) => ({

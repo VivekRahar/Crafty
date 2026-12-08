@@ -1,12 +1,14 @@
-const API_BASE = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+const API_BASE = (typeof process !== 'undefined' ? process.env.NEXT_PUBLIC_API_URL || '' : '').replace(/\/$/, '');
 
 const TOKEN_STORAGE_KEY = 'crafty-auth-token';
 
 export function getAuthToken() {
+  if (typeof window === 'undefined') return '';
   return localStorage.getItem(TOKEN_STORAGE_KEY) || '';
 }
 
 export function setAuthToken(token) {
+  if (typeof window === 'undefined') return;
   if (token) {
     localStorage.setItem(TOKEN_STORAGE_KEY, token);
   } else {

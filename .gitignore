@@ -1,5 +1,7 @@
 node_modules
 dist
+.next
+out
 .env
 .vercel
 server/data/*.db

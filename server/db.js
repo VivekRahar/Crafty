@@ -12,10 +12,17 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '..');
 
-let pgPool = null;
-let sqliteDb = null;
-let dbMode = 'sqlite';
-let initPromise = null;
+const globalCache = globalThis.__craftyDbCache || (globalThis.__craftyDbCache = {
+  pgPool: null,
+  sqliteDb: null,
+  dbMode: 'sqlite',
+  initPromise: null,
+});
+
+let pgPool = globalCache.pgPool;
+let sqliteDb = globalCache.sqliteDb;
+let dbMode = globalCache.dbMode;
+let initPromise = globalCache.initPromise;
 
 function toSqliteSql(sql) {
   return sql.replace(/\$(\d+)/g, '?');
@@ -135,13 +142,19 @@ async function executeSql(sql, params = []) {
 }
 
 export async function ensureDatabase() {
-  if (!initPromise) {
+  if (!globalCache.initPromise || (dbMode === 'mongodb' && mongoose.connection.readyState !== 1)) {
     initPromise = initDatabase().catch((err) => {
       initPromise = null;
+      globalCache.initPromise = null;
       throw err;
     });
+    globalCache.initPromise = initPromise;
   }
-  return initPromise;
+  await globalCache.initPromise;
+  dbMode = globalCache.dbMode;
+  pgPool = globalCache.pgPool;
+  sqliteDb = globalCache.sqliteDb;
+  return globalCache.initPromise;
 }
 
 export async function initDatabase() {
@@ -153,6 +166,7 @@ export async function initDatabase() {
       await mongoose.connect(mongoUri);
     }
     dbMode = 'mongodb';
+    globalCache.dbMode = 'mongodb';
     const seedCrafts = loadSeedCrafts();
     if ((await CraftModel.countDocuments()) < seedCrafts.length) {
       await CraftModel.bulkWrite(
@@ -182,6 +196,8 @@ export async function initDatabase() {
     });
     await pgPool.query('SELECT 1');
     dbMode = 'postgresql';
+    globalCache.pgPool = pgPool;
+    globalCache.dbMode = 'postgresql';
 
     const schemaSql = fs.readFileSync(path.join(__dirname, 'schema.sql'), 'utf8');
     await pgPool.query(schemaSql);
@@ -192,6 +208,8 @@ export async function initDatabase() {
     sqliteDb = new DatabaseSync(dbPath);
     sqliteDb.exec('PRAGMA foreign_keys = ON;');
     dbMode = 'sqlite';
+    globalCache.sqliteDb = sqliteDb;
+    globalCache.dbMode = 'sqlite';
 
     sqliteDb.exec(`
       CREATE TABLE IF NOT EXISTS users (
