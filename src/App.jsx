@@ -42,25 +42,19 @@ const normalizeFallbackCrafts = (records) =>
 const FALLBACK_CRAFTS = normalizeFallbackCrafts(localCraftRecords);
 const FEATURED_IDS = ['pashmina-kashmir', 'banarasi-brocade', 'jaipur-blue-pottery', 'madhubani-painting'];
 
-function ScoreBar({ label, value, accent = 'teal' }) {
+function ScoreBar({ label, value }) {
   const barColor =
-    accent === 'sky'
-      ? 'bg-sky-400'
-      : value >= 75
-      ? 'bg-teal-400'
-      : value >= 52
-      ? 'bg-amber-400'
-      : 'bg-rose-400';
+    value >= 75 ? 'bg-sky-600' : value >= 52 ? 'bg-amber-500' : 'bg-rose-500';
 
   return (
-    <div className="rounded-xl border border-[#1b4e57] bg-[#06181f] p-2.5">
-      <div className="flex items-center justify-between text-[11px]">
-        <span className="text-[#8cb5bd]">{label}</span>
-        <strong className="text-[#f0f9fa]">{value}%</strong>
+    <div className="py-1.5">
+      <div className="flex items-center justify-between text-xs">
+        <span className="text-slate-600">{label}</span>
+        <strong className="text-slate-900">{value}%</strong>
       </div>
-      <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-[#10333b]">
+      <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-sm bg-sky-100">
         <div
-          className={`h-full rounded-full ${barColor}`}
+          className={`h-full rounded-sm ${barColor}`}
           style={{ width: `${Math.min(100, Math.max(0, value))}%` }}
         />
       </div>
@@ -425,29 +419,23 @@ function CraftyApp({ page }) {
     >
       {/* HOME: HERO + CRAFT VERIFICATION WORKBENCH */}
       {page === 'home' && (
-        <div className="space-y-10">
-          <section className="relative overflow-hidden rounded-3xl border border-[#1d5460] bg-gradient-to-br from-[#0c2d3a] via-[#092429] to-[#08211f] p-6 shadow-2xl sm:p-9">
-            <div className="grid items-center gap-8 lg:grid-cols-[1.15fr_0.85fr]">
+        <div className="space-y-8">
+          <section className="rounded-xl border border-sky-300 bg-white p-6 shadow-sm sm:p-8">
+            <div className="grid items-center gap-8 lg:grid-cols-[1.2fr_0.8fr]">
               <div>
-                <div className="inline-flex items-center gap-2 rounded-full border border-sky-400/35 bg-sky-500/10 px-3.5 py-1 text-xs font-semibold text-sky-200">
-                  <span className="h-2 w-2 rounded-full bg-teal-400" />
-                  Crafty · Indian Handicraft &amp; GI Guide
-                </div>
-                <h1 className="mt-4 font-serif text-3xl font-bold leading-tight text-[#f0f9fa] sm:text-5xl">
+                <h1 className="font-serif text-3xl font-bold leading-tight text-slate-900 sm:text-5xl">
                   Check Indian crafts with{' '}
-                  <span className="bg-gradient-to-r from-teal-300 to-sky-300 bg-clip-text text-transparent">
-                    GI confidence.
-                  </span>
+                  <span className="text-sky-600">GI confidence.</span>
                 </h1>
-                <p className="mt-4 max-w-xl text-sm leading-6 text-[#9ec4ca] sm:text-base">
+                <p className="mt-3.5 max-w-xl text-sm leading-6 text-slate-600 sm:text-base">
                   Upload photos of Pashmina, Banarasi silk, Blue Pottery, Madhubani paintings, or
-                  regional ODOP crafts. Crafty compares colour palettes, surface details, and
+                  regional GI crafts. Crafty compares colour palettes, surface details, and
                   official Geographical Indication records side by side.
                 </p>
                 <div className="mt-6 flex flex-wrap gap-3">
                   <a
                     href="#verify-studio"
-                    className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-teal-400 to-sky-400 px-5 py-3 text-sm font-bold text-[#05181e] transition hover:brightness-105"
+                    className="inline-flex items-center gap-2 rounded-lg bg-sky-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-sky-700"
                   >
                     Start Craft Check
                     <ArrowRight size={16} />
@@ -458,28 +446,26 @@ function CraftyApp({ page }) {
                       setShowAll(true);
                       navigate('library');
                     }}
-                    className="inline-flex items-center gap-2 rounded-xl border border-[#225d68] bg-[#0d313b] px-5 py-3 text-sm font-semibold text-[#d7f1f3] transition hover:border-teal-400/50 hover:bg-[#12404b]"
+                    className="inline-flex items-center gap-2 rounded-lg border border-sky-300 bg-sky-50 px-5 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-sky-100"
                   >
-                    Explore {crafts.length} ODOP Crafts
+                    Explore {crafts.length} Crafts
                   </button>
                 </div>
               </div>
 
-              <div className="relative mx-auto w-full max-w-md">
-                <div className="overflow-hidden rounded-2xl border-2 border-[#235e69] bg-[#06181f] p-2 shadow-2xl">
-                  <img
-                    src="/crafts/pashmina-kashmir.jpg"
-                    alt="Kashmiri Pashmina handicraft featured in Crafty"
-                    className="h-52 w-full rounded-xl object-cover sm:h-60"
-                  />
-                  <div className="mt-2.5 flex items-center justify-between px-2 pb-1 text-xs">
-                    <span className="font-serif text-sm font-semibold text-[#f0f9fa]">
-                      Kashmiri Pashmina
-                    </span>
-                    <span className="inline-flex items-center gap-1 rounded-full bg-teal-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-teal-200">
-                      <MapPin size={12} className="text-sky-300" /> Srinagar · GI #0046
-                    </span>
-                  </div>
+              <div className="mx-auto w-full max-w-md">
+                <img
+                  src="/crafts/pashmina-kashmir.jpg"
+                  alt="Kashmiri Pashmina handicraft featured in Crafty"
+                  className="h-56 w-full rounded-lg border border-sky-200 object-cover sm:h-64"
+                />
+                <div className="mt-2.5 flex items-center justify-between text-xs text-slate-600">
+                  <span className="font-serif text-sm font-bold text-slate-900">
+                    Kashmiri Pashmina
+                  </span>
+                  <span className="inline-flex items-center gap-1 font-medium text-sky-700">
+                    <MapPin size={12} /> Srinagar · GI #0046
+                  </span>
                 </div>
               </div>
             </div>
@@ -487,33 +473,27 @@ function CraftyApp({ page }) {
 
           {/* Main Verification Workbench */}
           <section id="verify-studio" className="scroll-mt-20">
-            <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-sky-300">
-                  Crafty Inspection Desk
-                </p>
-                <h2 className="mt-1 font-serif text-2xl font-bold text-[#f0f9fa] sm:text-3xl">
-                  Inspect craft texture, colour &amp; GI tag
-                </h2>
-              </div>
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#1d545e] bg-[#092128] px-3 py-1.5 text-xs font-medium text-[#b5dce0]">
-                <ShieldCheck size={14} className="text-teal-300" />
-                Visual &amp; GI Reference Check Ready
-              </span>
+            <div className="mb-5 border-b border-sky-300 pb-3">
+              <p className="text-xs font-semibold uppercase tracking-wider text-sky-700">
+                Crafty Inspection Desk
+              </p>
+              <h2 className="mt-1 font-serif text-2xl font-bold text-slate-900 sm:text-3xl">
+                Inspect craft texture, colour &amp; GI tag
+              </h2>
             </div>
 
             <div className="grid gap-6 lg:grid-cols-[1.06fr_0.94fr]">
               {/* Left Upload & Metadata Card */}
-              <div className="crafty-card rounded-2xl p-5 sm:p-7">
+              <div className="crafty-card rounded-xl p-5 sm:p-6">
                 <div className="mb-4 flex items-center justify-between">
-                  <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#8ab4bc]">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">
                     01 / Primary Craft Photo (Required)
                   </span>
                   {(image || macroImage || giTagImage) && (
                     <button
                       type="button"
                       onClick={resetUpload}
-                      className="inline-flex items-center gap-1 text-xs font-medium text-[#9ac2c9] hover:text-sky-300"
+                      className="inline-flex items-center gap-1 text-xs font-medium text-sky-700 hover:underline"
                     >
                       <RotateCcw size={13} /> Clear all
                     </button>
@@ -528,10 +508,10 @@ function CraftyApp({ page }) {
                     e.preventDefault();
                     chooseImage(e.dataTransfer.files?.[0], setImage);
                   }}
-                  className={`group relative flex min-h-[200px] w-full flex-col items-center justify-center overflow-hidden rounded-2xl border-2 border-dashed transition ${
+                  className={`group relative flex min-h-[200px] w-full flex-col items-center justify-center overflow-hidden rounded-lg border-2 border-dashed transition ${
                     image
-                      ? 'border-teal-400/50 bg-[#06181f]'
-                      : 'border-[#205862] bg-[#071c23] hover:border-sky-400/70 hover:bg-[#0a252d]'
+                      ? 'border-sky-500 bg-sky-50'
+                      : 'border-sky-300 bg-sky-50/60 hover:border-sky-500 hover:bg-sky-50'
                   }`}
                 >
                   {image ? (
@@ -539,21 +519,19 @@ function CraftyApp({ page }) {
                       <img
                         src={image.url}
                         alt="Uploaded primary craft preview"
-                        className="absolute inset-0 h-full w-full bg-[#05141a] object-contain"
+                        className="absolute inset-0 h-full w-full bg-slate-950 object-contain"
                       />
-                      <span className="absolute bottom-3 left-3 rounded-full border border-[#235d67] bg-[#06181f]/90 px-3 py-1 text-xs font-medium text-[#e7f5f7]">
+                      <span className="absolute bottom-2.5 left-2.5 rounded-md bg-black/80 px-2.5 py-1 text-xs font-medium text-white">
                         {image.name}
                       </span>
                     </>
                   ) : (
                     <div className="px-4 text-center">
-                      <span className="mx-auto mb-3 grid h-12 w-12 place-items-center rounded-full border border-[#225c67] bg-[#0c2d37] text-sky-300">
-                        <ImagePlus size={22} />
-                      </span>
-                      <p className="text-sm font-semibold text-[#edf8fa]">
-                        Drop primary craft photo here or <span className="text-teal-300">browse</span>
+                      <ImagePlus size={26} className="mx-auto mb-2.5 text-sky-600" />
+                      <p className="text-sm font-semibold text-slate-900">
+                        Drop primary craft photo here or <span className="text-sky-600">browse</span>
                       </p>
-                      <p className="mt-1 text-xs text-[#7ca6ae]">JPG, PNG, or WEBP · max 5 MB</p>
+                      <p className="mt-1 text-xs text-slate-500">JPG, PNG, or WEBP · max 5 MB</p>
                     </div>
                   )}
                 </button>
@@ -570,18 +548,18 @@ function CraftyApp({ page }) {
                   <button
                     type="button"
                     onClick={() => macroRef.current?.click()}
-                    className={`flex items-center gap-3 rounded-xl border p-3 text-left transition ${
+                    className={`flex items-center gap-3 rounded-lg border p-3 text-left transition ${
                       macroImage
-                        ? 'border-teal-400/50 bg-[#0b2b33]'
-                        : 'border-[#1d515b] bg-[#06181f] hover:border-sky-400/50'
+                        ? 'border-sky-500 bg-sky-50'
+                        : 'border-sky-200 bg-sky-50/40 hover:border-sky-400'
                     }`}
                   >
-                    <Layers size={18} className="shrink-0 text-sky-300" />
+                    <Layers size={18} className="shrink-0 text-sky-600" />
                     <div className="min-w-0">
-                      <p className="truncate text-xs font-semibold text-[#eef9fa]">
+                      <p className="truncate text-xs font-semibold text-slate-900">
                         {macroImage ? macroImage.name : 'Close-up / Reverse Weave (Optional)'}
                       </p>
-                      <p className="text-[10px] text-[#7ca6ae]">Helps inspect weave &amp; grain</p>
+                      <p className="text-[11px] text-slate-500">Helps inspect weave &amp; grain</p>
                     </div>
                   </button>
                   <input
@@ -595,18 +573,18 @@ function CraftyApp({ page }) {
                   <button
                     type="button"
                     onClick={() => giTagRef.current?.click()}
-                    className={`flex items-center gap-3 rounded-xl border p-3 text-left transition ${
+                    className={`flex items-center gap-3 rounded-lg border p-3 text-left transition ${
                       giTagImage
-                        ? 'border-teal-400/50 bg-[#0b2b33]'
-                        : 'border-[#1d515b] bg-[#06181f] hover:border-sky-400/50'
+                        ? 'border-sky-500 bg-sky-50'
+                        : 'border-sky-200 bg-sky-50/40 hover:border-sky-400'
                     }`}
                   >
-                    <Tag size={18} className="shrink-0 text-teal-300" />
+                    <Tag size={18} className="shrink-0 text-sky-600" />
                     <div className="min-w-0">
-                      <p className="truncate text-xs font-semibold text-[#eef9fa]">
+                      <p className="truncate text-xs font-semibold text-slate-900">
                         {giTagImage ? giTagImage.name : 'GI Tag / Hologram (Optional)'}
                       </p>
-                      <p className="text-[10px] text-[#7ca6ae]">Label &amp; tag cross-check</p>
+                      <p className="text-[11px] text-slate-500">Label &amp; tag cross-check</p>
                     </div>
                   </button>
                   <input
@@ -623,9 +601,9 @@ function CraftyApp({ page }) {
                   <div className="flex items-center justify-between">
                     <label
                       htmlFor="scan-craft"
-                      className="block text-xs font-semibold uppercase tracking-[0.16em] text-[#8ab4bc]"
+                      className="block text-xs font-semibold uppercase tracking-wider text-slate-500"
                     >
-                      02 / ODOP Craft Reference
+                      02 / Craft Reference
                     </label>
                     <button
                       type="button"
@@ -633,10 +611,8 @@ function CraftyApp({ page }) {
                         setCraftId('auto');
                         setScan(null);
                       }}
-                      className={`rounded-full px-2.5 py-0.5 text-[10px] font-semibold transition ${
-                        isAutoDetect
-                          ? 'bg-gradient-to-r from-teal-400 to-sky-400 text-[#05181e]'
-                          : 'border border-[#205862] text-[#9ac2c9] hover:text-white'
+                      className={`text-xs font-semibold transition ${
+                        isAutoDetect ? 'text-sky-700 underline' : 'text-slate-500 hover:text-slate-900'
                       }`}
                     >
                       Auto-Match Craft
@@ -650,7 +626,7 @@ function CraftyApp({ page }) {
                       setCraftId(event.target.value);
                       setScan(null);
                     }}
-                    className="mt-2.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3.5 py-3 text-sm text-[#eef9fa]"
+                    className="mt-2 w-full rounded-lg border border-sky-300 bg-white px-3.5 py-2.5 text-sm text-slate-900"
                   >
                     <option value="auto">Auto-Match Craft from Uploaded Photo</option>
                     {crafts.map((item) => (
@@ -669,14 +645,14 @@ function CraftyApp({ page }) {
                           setCraftId(item.id);
                           setScan(null);
                         }}
-                        className={`rounded-xl border px-3 py-2 text-left transition ${
+                        className={`rounded-lg border px-3 py-2 text-left transition ${
                           craftId === item.id
-                            ? 'border-sky-400 bg-[#0e3945] text-[#f0f9fa]'
-                            : 'border-[#1b4c55] bg-[#071c23] text-[#9ac2c9] hover:border-teal-400/40'
+                            ? 'border-sky-600 bg-sky-50 text-slate-900'
+                            : 'border-sky-200 bg-white text-slate-700 hover:border-sky-400'
                         }`}
                       >
                         <span className="block truncate text-xs font-semibold">{item.name}</span>
-                        <span className="mt-0.5 block truncate text-[10px] text-[#7aa4ac]">
+                        <span className="mt-0.5 block truncate text-[10px] text-slate-500">
                           {item.state}
                         </span>
                       </button>
@@ -687,35 +663,35 @@ function CraftyApp({ page }) {
                 {/* Metadata + Price Check */}
                 <div className="mt-5 grid gap-3 sm:grid-cols-3">
                   <div>
-                    <label className="block text-[11px] font-semibold text-[#8ab4bc]">
+                    <label className="block text-[11px] font-semibold text-slate-700">
                       Claimed District
                     </label>
                     <input
                       value={claimedDistrict}
                       onChange={(e) => setClaimedDistrict(e.target.value)}
                       placeholder={isAutoDetect ? 'e.g. Srinagar' : craft.district}
-                      className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2 text-xs text-[#edf8fa] placeholder:text-[#567f87]"
+                      className="mt-1.5 w-full rounded-lg border border-sky-300 bg-white px-3 py-2 text-xs text-slate-900 placeholder:text-slate-400"
                     />
                   </div>
                   <div>
-                    <label className="block text-[11px] font-semibold text-[#8ab4bc]">
+                    <label className="block text-[11px] font-semibold text-slate-700">
                       Seller GI Number
                     </label>
                     <input
                       value={giTagInput}
                       onChange={(e) => setGiTagInput(e.target.value)}
                       placeholder={isAutoDetect ? 'e.g. 0046' : craft.giNumber}
-                      className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2 text-xs text-[#edf8fa] placeholder:text-[#567f87]"
+                      className="mt-1.5 w-full rounded-lg border border-sky-300 bg-white px-3 py-2 text-xs text-slate-900 placeholder:text-slate-400"
                     />
                   </div>
                   <div>
-                    <label className="block text-[11px] font-semibold text-[#8ab4bc]">
+                    <label className="block text-[11px] font-semibold text-slate-700">
                       Quoted Price (₹ INR)
                     </label>
                     <div className="relative mt-1.5">
                       <IndianRupee
                         size={12}
-                        className="absolute left-2.5 top-1/2 -translate-y-1/2 text-[#7ca6ae]"
+                        className="absolute left-2.5 top-1/2 -translate-y-1/2 text-slate-400"
                       />
                       <input
                         type="number"
@@ -723,7 +699,7 @@ function CraftyApp({ page }) {
                         value={quotedPrice}
                         onChange={(e) => setQuotedPrice(e.target.value)}
                         placeholder="e.g. 8500"
-                        className="w-full rounded-xl border border-[#1d545d] bg-[#06181f] py-2 pl-7 pr-3 text-xs text-[#edf8fa] placeholder:text-[#567f87]"
+                        className="w-full rounded-lg border border-sky-300 bg-white py-2 pl-7 pr-3 text-xs text-slate-900 placeholder:text-slate-400"
                       />
                     </div>
                   </div>
@@ -733,7 +709,7 @@ function CraftyApp({ page }) {
                   type="button"
                   disabled={!image || loading}
                   onClick={handleAnalyze}
-                  className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-400 to-sky-400 py-3.5 text-sm font-bold text-[#05181e] transition hover:brightness-105 disabled:cursor-not-allowed disabled:bg-[#133a42] disabled:bg-none disabled:text-[#658f97]"
+                  className="mt-6 flex w-full items-center justify-center gap-2 rounded-lg bg-sky-600 py-3 text-sm font-semibold text-white transition hover:bg-sky-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400"
                 >
                   <Sparkles size={16} />
                   {loading ? 'Checking craft details...' : 'Check Craft Authenticity'}
@@ -743,7 +719,7 @@ function CraftyApp({ page }) {
                 {uploadError && (
                   <p
                     role="alert"
-                    className="mt-3 rounded-xl border border-rose-500/40 bg-rose-950/50 px-3.5 py-2.5 text-xs text-rose-200"
+                    className="mt-3 rounded-lg border border-rose-300 bg-rose-50 px-3.5 py-2.5 text-xs text-rose-700"
                   >
                     {uploadError}
                   </p>
@@ -751,17 +727,17 @@ function CraftyApp({ page }) {
               </div>
 
               {/* Right Analysis & Side-by-Side Result Card */}
-              <div className="crafty-card flex flex-col justify-between rounded-2xl p-5 sm:p-7">
+              <div className="crafty-card flex flex-col justify-between rounded-xl p-5 sm:p-6">
                 <div>
-                  <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-                    <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#8ab4bc]">
+                  <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-sky-100 pb-3">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">
                       {scan
                         ? 'Verification Report'
                         : isAutoDetect
                         ? 'Auto-Match Mode'
                         : 'Selected GI Reference'}
                     </span>
-                    <span className="rounded-full border border-teal-400/30 bg-teal-500/15 px-2.5 py-1 text-[11px] font-semibold text-teal-200">
+                    <span className="text-xs font-semibold text-sky-700">
                       {isAutoDetect && !scan
                         ? 'Auto-Match Active'
                         : `${scan?.autoDetected ? 'Auto-Matched · ' : ''}GI #${craft.giNumber} · ${
@@ -771,50 +747,46 @@ function CraftyApp({ page }) {
                   </div>
 
                   {image && scan ? (
-                    <div className="grid grid-cols-2 gap-3 rounded-2xl border border-[#1b4e57] bg-[#06181f] p-3">
+                    <div className="grid grid-cols-2 gap-3 pb-4">
                       <div>
-                        <span className="mb-1.5 block text-[10px] font-semibold uppercase tracking-wider text-[#8cb5bd]">
+                        <span className="mb-1.5 block text-[10px] font-semibold uppercase tracking-wider text-slate-500">
                           Your Upload
                         </span>
-                        <div className="overflow-hidden rounded-xl border border-[#1f555f]">
-                          <img
-                            src={image.url}
-                            alt="Uploaded craft"
-                            className="h-32 w-full object-cover transition duration-300 hover:scale-125"
-                          />
-                        </div>
+                        <img
+                          src={image.url}
+                          alt="Uploaded craft"
+                          className="h-32 w-full rounded-lg border border-sky-200 object-cover"
+                        />
                       </div>
                       <div>
-                        <span className="mb-1.5 block text-[10px] font-semibold uppercase tracking-wider text-sky-300">
+                        <span className="mb-1.5 block text-[10px] font-semibold uppercase tracking-wider text-sky-700">
                           GI Reference ({craft.name})
                         </span>
-                        <div className="overflow-hidden rounded-xl border border-[#1f555f]">
-                          <img
-                            src={craft.heroImage || craft.imageUrl}
-                            alt={craft.name}
-                            className="h-32 w-full object-cover transition duration-300 hover:scale-125"
-                          />
-                        </div>
+                        <img
+                          src={craft.heroImage || craft.imageUrl}
+                          alt={craft.name}
+                          className="h-32 w-full rounded-lg border border-sky-200 object-cover"
+                        />
                       </div>
                     </div>
                   ) : (
-                    <div className="flex gap-4 rounded-2xl border border-[#1b4e57] bg-[#06181f] p-3.5">
+                    <div className="flex gap-4 pb-4">
                       <img
                         src={craft.heroImage || craft.imageUrl}
                         alt={craft.name}
-                        className="h-24 w-24 shrink-0 rounded-xl object-cover"
+                        className="h-24 w-24 shrink-0 rounded-lg border border-sky-200 object-cover"
                       />
                       <div className="min-w-0">
-                        <h3 className="font-serif text-xl font-bold text-[#f0f9fa]">
+                        <h3 className="font-serif text-xl font-bold text-slate-900">
                           {isAutoDetect && !scan ? 'Automatic Craft Identification' : craft.name}
                         </h3>
-                        <p className="mt-1 flex items-center gap-1 text-xs text-[#9ac2c9]">
-                          <MapPin size={13} className="text-sky-300" />
+                        <p className="mt-1 flex items-center gap-1 text-xs text-slate-600">
+                          <MapPin size={13} className="text-sky-600" />
                           {isAutoDetect && !scan
-                            ? 'Crafty will match your photo to the closest ODOP craft'
+                            ? 'Crafty will match your photo to the closest registered craft'
                             : `${craft.district}, ${craft.state}`}
                         </p>
-                        <span className="mt-2 inline-block rounded-md bg-[#0e343d] px-2 py-0.5 text-[11px] font-medium text-teal-200">
+                        <span className="mt-2 inline-block text-xs font-medium text-sky-700">
                           {craft.category || craft.type}
                         </span>
                       </div>
@@ -822,55 +794,53 @@ function CraftyApp({ page }) {
                   )}
 
                   {scan && scores ? (
-                    <div className="mt-4 space-y-3 rounded-2xl border border-[#225d67] bg-[#071b22] p-4">
+                    <div className="space-y-4 border-t border-sky-200 pt-4">
                       <div className="flex items-start justify-between gap-3">
                         <div>
-                          <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.15em] text-[#88b2ba]">
+                          <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">
                             Visual &amp; GI Indicator
                           </span>
                           <h4
-                            className={`mt-1 text-lg font-bold ${
+                            className={`mt-0.5 text-lg font-bold ${
                               scan.confidence >= 75
-                                ? 'text-teal-300'
+                                ? 'text-sky-700'
                                 : scan.confidence >= 52
-                                ? 'text-[#f2be66]'
-                                : 'text-rose-300'
+                                ? 'text-amber-700'
+                                : 'text-rose-700'
                             }`}
                           >
                             {scan.verdict}
                           </h4>
                         </div>
-                        <span className="rounded-xl border border-sky-400/40 bg-sky-500/15 px-3 py-1.5 text-base font-bold text-sky-200">
+                        <span className="rounded-lg bg-sky-600 px-3 py-1.5 text-base font-bold text-white">
                           {scan.confidence}%
                         </span>
                       </div>
 
-                      <div className="grid grid-cols-2 gap-2">
+                      <div className="grid grid-cols-2 gap-x-5 gap-y-2 border-y border-sky-100 py-3">
                         <ScoreBar label="Weave & Texture" value={scores.weaveTexture ?? scan.confidence} />
                         <ScoreBar label="Motif & Pattern" value={scores.motifGeometry ?? scan.confidence} />
                         <ScoreBar label="Dye & Colour" value={scores.colorCue} />
-                        <ScoreBar label="GI & Origin" value={scores.giRegistry} accent="sky" />
+                        <ScoreBar label="GI & Origin" value={scores.giRegistry} />
                       </div>
 
                       {cvMetrics && (
-                        <div className="rounded-xl border border-[#194851] bg-[#06181f] p-3">
-                          <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#8cb5bd]">
-                            <span>Measured Colour Swatches</span>
+                        <div>
+                          <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-600">
+                            <span className="font-semibold text-slate-800">Colour Swatches</span>
                             <span>
-                              Texture Detail:{' '}
-                              <strong className="text-teal-300">{cvMetrics.meanEdgeMagnitude}</strong> ·
-                              Saturation:{' '}
-                              <strong className="text-sky-300">{cvMetrics.meanSaturation}%</strong>
+                              Detail: <strong className="text-slate-900">{cvMetrics.meanEdgeMagnitude}</strong> ·
+                              Saturation: <strong className="text-sky-700">{cvMetrics.meanSaturation}%</strong>
                             </span>
                           </div>
-                          <div className="mt-2 flex flex-wrap gap-1.5">
+                          <div className="mt-2 flex flex-wrap gap-2">
                             {(cvMetrics.dominantSwatches || []).map((sw) => (
                               <span
                                 key={sw.hex}
-                                className="inline-flex items-center gap-1.5 rounded-full border border-[#1f535c] bg-[#0a232b] px-2 py-0.5 font-mono text-[10px] text-[#d5f0f2]"
+                                className="inline-flex items-center gap-1.5 rounded border border-sky-200 bg-sky-50/70 px-2 py-0.5 font-mono text-[10px] text-slate-700"
                               >
                                 <span
-                                  className="h-2.5 w-2.5 rounded-full border border-white/25"
+                                  className="h-2.5 w-2.5 rounded-sm border border-slate-300"
                                   style={{ backgroundColor: sw.hex }}
                                 />
                                 {sw.hex} · {sw.sharePct}%
@@ -882,12 +852,12 @@ function CraftyApp({ page }) {
 
                       {report?.priceAssessment && (
                         <div
-                          className={`rounded-xl border p-3 text-xs ${
+                          className={`rounded-lg border p-3 text-xs ${
                             report.priceAssessment.status === 'high-risk'
-                              ? 'border-rose-500/40 bg-rose-950/40 text-rose-200'
+                              ? 'border-rose-300 bg-rose-50 text-rose-800'
                               : report.priceAssessment.status === 'caution'
-                              ? 'border-amber-500/40 bg-amber-950/40 text-amber-200'
-                              : 'border-teal-500/35 bg-teal-950/40 text-teal-200'
+                              ? 'border-amber-300 bg-amber-50 text-amber-800'
+                              : 'border-sky-200 bg-sky-50 text-sky-900'
                           }`}
                         >
                           <strong className="block">Price Check</strong>
@@ -896,10 +866,10 @@ function CraftyApp({ page }) {
                       )}
 
                       {Array.isArray(report?.findings) && (
-                        <ul className="space-y-1.5 text-xs text-[#b7dce0]">
+                        <ul className="space-y-1.5 text-xs text-slate-700">
                           {report.findings.map((line, i) => (
                             <li key={i} className="flex items-start gap-2">
-                              <Check size={13} className="mt-0.5 shrink-0 text-teal-400" />
+                              <Check size={13} className="mt-0.5 shrink-0 text-sky-600" />
                               <span>{line}</span>
                             </li>
                           ))}
@@ -907,7 +877,7 @@ function CraftyApp({ page }) {
                       )}
 
                       {Array.isArray(report?.redFlags) && report.redFlags.length > 0 && (
-                        <div className="rounded-xl border border-rose-500/35 bg-rose-950/30 p-3 text-xs text-rose-200">
+                        <div className="rounded-lg border border-rose-300 bg-rose-50 p-3 text-xs text-rose-800">
                           <span className="mb-1 inline-flex items-center gap-1 font-semibold">
                             <AlertTriangle size={13} /> Attention Flags
                           </span>
@@ -920,8 +890,8 @@ function CraftyApp({ page }) {
                       )}
 
                       {Array.isArray(report?.whatCannotBeVerifiedFromPhoto) && (
-                        <div className="rounded-xl border border-[#1f535c] bg-[#06181f] p-3 text-[11px] text-[#8ab4bc]">
-                          <strong className="block text-[#f2be66]">
+                        <div className="border-t border-sky-100 pt-3 text-[11px] text-slate-600">
+                          <strong className="block text-amber-700">
                             What cannot be verified from a photo alone:
                           </strong>
                           <ul className="mt-1 space-y-1">
@@ -932,37 +902,36 @@ function CraftyApp({ page }) {
                         </div>
                       )}
 
-                      {/* Where to Buy Authentic (#3) */}
                       {Array.isArray(scan.recommendedArtisans) &&
                         scan.recommendedArtisans.length > 0 && (
-                          <div className="rounded-xl border border-teal-400/30 bg-[#061b22] p-3">
+                          <div className="border-t border-sky-100 pt-3">
                             <div className="mb-2 flex items-center justify-between">
-                              <strong className="text-xs text-teal-200">
+                              <strong className="text-xs text-slate-900">
                                 Where to buy authentic ({craft.name})
                               </strong>
                               <button
                                 type="button"
                                 onClick={() => navigate('artisans')}
-                                className="text-[11px] font-semibold text-sky-300 hover:underline"
+                                className="text-[11px] font-semibold text-sky-700 hover:underline"
                               >
                                 Directory →
                               </button>
                             </div>
-                            <div className="space-y-2">
+                            <div className="divide-y divide-sky-100 rounded-lg border border-sky-200 bg-sky-50/50">
                               {scan.recommendedArtisans.slice(0, 2).map((guild) => (
                                 <div
                                   key={guild.id}
-                                  className="flex items-center justify-between gap-2 rounded-lg border border-[#1b4e57] bg-[#08222a] px-3 py-2 text-[11px]"
+                                  className="flex items-center justify-between gap-2 px-3 py-2 text-[11px]"
                                 >
                                   <div className="min-w-0">
-                                    <p className="truncate font-semibold text-[#eef9fa]">
+                                    <p className="truncate font-semibold text-slate-900">
                                       {guild.guildName}
                                     </p>
-                                    <p className="truncate text-[#8ab4bc]">
+                                    <p className="truncate text-slate-600">
                                       {guild.district}, {guild.state} · {guild.giAuthorizedNo}
                                     </p>
                                   </div>
-                                  <span className="shrink-0 rounded-full bg-teal-500/15 px-2 py-0.5 text-[10px] font-semibold text-teal-300">
+                                  <span className="shrink-0 font-semibold text-sky-700">
                                     Verified
                                   </span>
                                 </div>
@@ -971,12 +940,12 @@ function CraftyApp({ page }) {
                           </div>
                         )}
 
-                      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#194750] pt-3">
+                      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-sky-200 pt-3">
                         <div className="flex flex-wrap items-center gap-2">
                           <button
                             type="button"
                             onClick={() => setCertificateModalScan(scan)}
-                            className="inline-flex items-center gap-1.5 rounded-lg bg-gradient-to-r from-teal-400 to-sky-400 px-3 py-1.5 text-xs font-bold text-[#05181e] hover:brightness-105"
+                            className="inline-flex items-center gap-1.5 rounded-lg bg-sky-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-sky-700"
                           >
                             <Award size={14} />
                             Certificate ({scan.certificateCode})
@@ -985,7 +954,7 @@ function CraftyApp({ page }) {
                             type="button"
                             disabled={escalatingId === scan.id || scan.reviewStatus === 'escalated'}
                             onClick={() => handleEscalateScan(scan)}
-                            className="inline-flex items-center gap-1 rounded-lg border border-[#225c67] bg-[#0b2b34] px-2.5 py-1.5 text-[11px] font-semibold text-sky-300 hover:bg-[#113d48] disabled:opacity-60"
+                            className="inline-flex items-center gap-1 rounded-lg border border-sky-300 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-sky-700 hover:bg-sky-50 disabled:opacity-60"
                           >
                             {scan.reviewStatus === 'escalated'
                               ? 'Sent for Review'
@@ -997,26 +966,26 @@ function CraftyApp({ page }) {
                         <button
                           type="button"
                           onClick={() => setScan(null)}
-                          className="text-xs font-medium text-[#92b8c0] hover:text-white"
+                          className="text-xs font-medium text-slate-500 hover:text-slate-900"
                         >
                           Clear
                         </button>
                       </div>
                       {escalationMsg && (
-                        <p className="text-[11px] text-teal-300">{escalationMsg}</p>
+                        <p className="text-[11px] text-sky-700">{escalationMsg}</p>
                       )}
                     </div>
                   ) : (
-                    <div className="mt-5 rounded-2xl border border-[#1b4e57] bg-[#06181f] p-4">
+                    <div className="border-t border-sky-100 pt-4">
                       <div className="flex gap-3">
-                        <CircleHelp className="mt-0.5 shrink-0 text-sky-300" size={18} />
+                        <CircleHelp className="mt-0.5 shrink-0 text-sky-600" size={18} />
                         <div>
-                          <p className="text-sm font-semibold text-[#eef9fa]">
+                          <p className="text-sm font-semibold text-slate-900">
                             {isAutoDetect ? 'Auto-Match Ready' : 'What to look for'}
                           </p>
-                          <p className="mt-1 text-xs leading-5 text-[#9bc2c8]">
+                          <p className="mt-1 text-xs leading-5 text-slate-600">
                             {isAutoDetect
-                              ? 'Upload a clear craft photo and optionally a close-up weave or GI tag image. Crafty will match it to the closest ODOP craft and show visual indicators.'
+                              ? 'Upload a clear craft photo and optionally a close-up weave or GI tag image. Crafty will match it to the closest registered craft and show visual indicators.'
                               : craft.description}
                           </p>
                         </div>
@@ -1025,23 +994,23 @@ function CraftyApp({ page }) {
                   )}
                 </div>
 
-                <div className="mt-5 flex items-center justify-between border-t border-[#194750] pt-4 text-xs">
+                <div className="mt-5 flex items-center justify-between border-t border-sky-200 pt-4 text-xs">
                   {!isAutoDetect || scan ? (
                     <button
                       type="button"
                       onClick={() => routerNavigate(`/craft/${craft.id}`)}
-                      className="inline-flex items-center gap-1.5 font-semibold text-sky-300 hover:text-sky-200"
+                      className="inline-flex items-center gap-1.5 font-semibold text-sky-700 hover:underline"
                     >
                       Inspect full GI checklist
                       <ArrowRight size={13} />
                     </button>
                   ) : (
-                    <span className="text-[#7ca6ae]">Craft details appear after scan</span>
+                    <span className="text-slate-500">Craft details appear after scan</span>
                   )}
                   <button
                     type="button"
                     onClick={() => navigate('library')}
-                    className="text-[#8ab4bc] hover:text-white"
+                    className="font-medium text-slate-600 hover:text-slate-900"
                   >
                     All {crafts.length} crafts
                   </button>
@@ -1055,27 +1024,27 @@ function CraftyApp({ page }) {
       {/* LIBRARY PAGE */}
       {page === 'library' && (
         <section className="space-y-6">
-          <div className="flex flex-wrap items-end justify-between gap-4">
+          <div className="flex flex-wrap items-end justify-between gap-4 border-b border-sky-300 pb-4">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-sky-300">
-                ODOP &amp; GI Catalog · {crafts.length} Crafts
+              <p className="text-xs font-semibold uppercase tracking-wider text-sky-700">
+                Craft Catalog · {crafts.length} Crafts
               </p>
-              <h1 className="mt-1 font-serif text-3xl font-bold text-[#f0f9fa]">
+              <h1 className="mt-1 font-serif text-3xl font-bold text-slate-900">
                 Registered Indian Handicrafts
               </h1>
             </div>
             <button
               type="button"
               onClick={() => setShowAll(!showAll)}
-              className="text-xs font-semibold text-teal-300 hover:underline"
+              className="text-xs font-semibold text-sky-700 hover:underline"
             >
               {showAll ? 'Show featured' : `Show all ${crafts.length} crafts`}
             </button>
           </div>
 
-          <div className="crafty-card space-y-3 rounded-2xl p-4">
-            <div className="flex items-center gap-2.5 rounded-xl border border-[#1d545d] bg-[#06181f] px-3.5 py-2.5">
-              <Search size={16} className="text-[#7ca6ae]" />
+          <div className="crafty-card space-y-3 rounded-xl p-4">
+            <div className="flex items-center gap-2.5 rounded-lg border border-sky-300 bg-sky-50/40 px-3.5 py-2">
+              <Search size={16} className="text-slate-500" />
               <input
                 value={query}
                 onChange={(e) => {
@@ -1083,11 +1052,11 @@ function CraftyApp({ page }) {
                   setShowAll(true);
                 }}
                 placeholder="Search by craft name, state, district, or GI number..."
-                className="w-full bg-transparent text-sm text-[#edf8fa] outline-none placeholder:text-[#658f97]"
+                className="w-full bg-transparent text-sm text-slate-900 outline-none placeholder:text-slate-400"
               />
               {query && (
                 <button type="button" onClick={() => setQuery('')} aria-label="Clear search">
-                  <X size={15} className="text-[#8ab4bc]" />
+                  <X size={15} className="text-slate-500" />
                 </button>
               )}
             </div>
@@ -1100,7 +1069,7 @@ function CraftyApp({ page }) {
                   setDistrictFilter('All districts');
                   setShowAll(true);
                 }}
-                className="rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-xs text-[#e6f5f7]"
+                className="rounded-lg border border-sky-300 bg-white px-3 py-2 text-xs text-slate-800"
               >
                 <option>All states</option>
                 {states.map((s) => (
@@ -1114,7 +1083,7 @@ function CraftyApp({ page }) {
                   setDistrictFilter(e.target.value);
                   setShowAll(true);
                 }}
-                className="rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-xs text-[#e6f5f7]"
+                className="rounded-lg border border-sky-300 bg-white px-3 py-2 text-xs text-slate-800"
               >
                 <option>All districts</option>
                 {districts.map((d) => (
@@ -1128,7 +1097,7 @@ function CraftyApp({ page }) {
                   setTypeFilter(e.target.value);
                   setShowAll(true);
                 }}
-                className="rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-xs text-[#e6f5f7]"
+                className="rounded-lg border border-sky-300 bg-white px-3 py-2 text-xs text-slate-800"
               >
                 <option>All types</option>
                 {categories.map((c) => (
@@ -1142,10 +1111,10 @@ function CraftyApp({ page }) {
                   setGiOnly(!giOnly);
                   setShowAll(true);
                 }}
-                className={`rounded-xl border px-3 py-2.5 text-xs font-semibold transition ${
+                className={`rounded-lg border px-3 py-2 text-xs font-semibold transition ${
                   giOnly
-                    ? 'border-sky-400 bg-[#0f3944] text-sky-200'
-                    : 'border-[#1d545d] bg-[#06181f] text-[#b4dbe0]'
+                    ? 'border-sky-600 bg-sky-600 text-white'
+                    : 'border-sky-300 bg-white text-slate-700 hover:bg-sky-50'
                 }`}
               >
                 {giOnly ? '✓ GI Registered Only' : `Showing ${filtered.length} crafts`}
@@ -1167,44 +1136,44 @@ function CraftyApp({ page }) {
               return (
                 <article
                   key={item.id}
-                  className="crafty-card group overflow-hidden rounded-2xl transition"
+                  className="crafty-card group overflow-hidden rounded-xl transition"
                 >
-                  <div className="relative h-44 overflow-hidden">
+                  <div className="relative h-44 overflow-hidden border-b border-sky-200">
                     <img
                       src={item.heroImage || item.imageUrl}
                       alt={item.name}
                       className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                     />
-                    <span className="absolute left-3 top-3 rounded-full border border-teal-400/35 bg-[#06181f]/85 px-2.5 py-1 text-[10px] font-semibold text-teal-200 backdrop-blur-sm">
+                    <span className="absolute left-2.5 top-2.5 rounded-md bg-black/80 px-2.5 py-1 text-[10px] font-semibold text-white">
                       {item.category || item.type}
                     </span>
                     <button
                       type="button"
                       onClick={() => handleToggleFavorite(item.id)}
                       aria-label={saved ? `Remove ${item.name} from saved` : `Save ${item.name}`}
-                      className="absolute right-3 top-3 rounded-full border border-[#225c67] bg-[#06181f]/85 p-2 text-sky-300 backdrop-blur-sm transition hover:scale-105"
+                      className="absolute right-2.5 top-2.5 rounded-md bg-white/95 p-1.5 text-sky-600 shadow-sm transition hover:scale-105"
                     >
                       <Heart size={15} fill={saved ? 'currentColor' : 'none'} />
                     </button>
                   </div>
 
                   <div className="p-4">
-                    <h3 className="font-serif text-xl font-bold text-[#f0f9fa]">{item.name}</h3>
-                    <p className="mt-1 flex items-center gap-1 text-xs text-[#8db6be]">
-                      <MapPin size={12} className="text-sky-300" />
+                    <h3 className="font-serif text-xl font-bold text-slate-900">{item.name}</h3>
+                    <p className="mt-1 flex items-center gap-1 text-xs text-slate-600">
+                      <MapPin size={12} className="text-sky-600" />
                       {item.district}, {item.state}
                     </p>
-                    <p className="mt-2.5 line-clamp-2 text-xs leading-5 text-[#a4ccd1]">
+                    <p className="mt-2 line-clamp-2 text-xs leading-5 text-slate-600">
                       {item.description}
                     </p>
-                    <div className="mt-4 flex items-center justify-between border-t border-[#194750] pt-3 text-[11px] text-[#7ca6ae]">
+                    <div className="mt-4 flex items-center justify-between border-t border-sky-100 pt-3 text-[11px] text-slate-500">
                       <span>
                         GI #{item.giNumber} · {item.registeredYear || item.giYear}
                       </span>
                       <button
                         type="button"
                         onClick={() => routerNavigate(`/craft/${item.id}`)}
-                        className="font-semibold text-teal-300 hover:underline"
+                        className="font-semibold text-sky-700 hover:underline"
                       >
                         Details →
                       </button>
@@ -1216,7 +1185,7 @@ function CraftyApp({ page }) {
           </div>
 
           {filtered.length === 0 && (
-            <div className="crafty-card rounded-2xl p-8 text-center text-sm text-[#92b8c0]">
+            <div className="crafty-card rounded-xl p-8 text-center text-sm text-slate-600">
               No crafts match your current filters. Try clearing your search query.
             </div>
           )}
@@ -1229,73 +1198,73 @@ function CraftyApp({ page }) {
           <button
             type="button"
             onClick={() => navigate('library')}
-            className="text-xs font-semibold text-sky-300 hover:underline"
+            className="text-xs font-semibold text-sky-800 hover:underline"
           >
             ← Back to Crafty Library
           </button>
 
-          <div className="crafty-card grid overflow-hidden rounded-3xl lg:grid-cols-2">
+          <div className="crafty-card grid overflow-hidden rounded-xl lg:grid-cols-2">
             <img
               src={craft.heroImage || craft.imageUrl}
               alt={craft.name}
               className="h-72 w-full object-cover lg:h-full"
             />
-            <div className="p-6 sm:p-9">
+            <div className="p-6 sm:p-8">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="rounded-full border border-teal-400/35 bg-teal-500/15 px-3 py-1 text-xs font-semibold text-teal-200">
+                <span className="text-xs font-semibold text-sky-700">
                   GI Registration #{craft.giNumber}
                 </span>
                 <button
                   type="button"
                   onClick={() => handleToggleFavorite(craft.id)}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-[#225c67] bg-[#0a262f] px-3 py-1 text-xs font-semibold text-sky-300"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-sky-300 bg-sky-50 px-3 py-1 text-xs font-semibold text-sky-700"
                 >
                   <Heart size={14} fill={favorites.includes(craft.id) ? 'currentColor' : 'none'} />
                   {favorites.includes(craft.id) ? 'Saved' : 'Save craft'}
                 </button>
               </div>
 
-              <h1 className="mt-4 font-serif text-3xl font-bold text-[#f0f9fa] sm:text-4xl">
+              <h1 className="mt-3 font-serif text-3xl font-bold text-slate-900 sm:text-4xl">
                 {craft.name}
               </h1>
-              <p className="mt-1.5 flex items-center gap-1.5 text-sm text-[#9ac2c9]">
-                <MapPin size={15} className="text-sky-300" />
+              <p className="mt-1.5 flex items-center gap-1.5 text-sm text-slate-600">
+                <MapPin size={15} className="text-sky-600" />
                 {craft.district}, {craft.state}
               </p>
 
-              <p className="mt-5 text-sm leading-7 text-[#b5dce0]">{craft.description}</p>
+              <p className="mt-4 text-sm leading-7 text-slate-700">{craft.description}</p>
 
-              <div className="mt-6 grid grid-cols-2 gap-3">
-                <div className="rounded-xl border border-[#1d5059] bg-[#06181f] p-3.5">
-                  <span className="block text-[10px] uppercase tracking-wider text-[#7ca6ae]">
+              <div className="mt-5 grid grid-cols-2 divide-x divide-sky-200 rounded-lg border border-sky-200 bg-sky-50/60">
+                <div className="p-3.5">
+                  <span className="block text-[10px] uppercase tracking-wider text-slate-500">
                     GI Registration Year
                   </span>
-                  <strong className="mt-1 block text-lg text-sky-300">
+                  <strong className="mt-1 block text-lg text-sky-700">
                     {craft.registeredYear || craft.giYear}
                   </strong>
                 </div>
-                <div className="rounded-xl border border-[#1d5059] bg-[#06181f] p-3.5">
-                  <span className="block text-[10px] uppercase tracking-wider text-[#7ca6ae]">
+                <div className="p-3.5">
+                  <span className="block text-[10px] uppercase tracking-wider text-slate-500">
                     Craft Category
                   </span>
-                  <strong className="mt-1 block text-lg text-teal-300">
+                  <strong className="mt-1 block text-lg text-slate-900">
                     {craft.category || craft.type}
                   </strong>
                 </div>
               </div>
 
-              <h2 className="mt-6 font-serif text-xl font-bold text-[#f0f9fa]">
+              <h2 className="mt-6 font-serif text-xl font-bold text-slate-900">
                 Authenticity Indicators
               </h2>
-              <ul className="mt-3 space-y-2.5">
+              <ul className="mt-2 divide-y divide-sky-100">
                 {(craft.keyIndicators || craft.keyFeatures || []).map((feature) => (
                   <li
                     key={feature.name}
-                    className="flex items-start gap-2.5 rounded-xl border border-[#194851] bg-[#071c23] p-3 text-xs leading-5 text-[#b5dce0]"
+                    className="flex items-start gap-2.5 py-2.5 text-xs leading-5 text-slate-700"
                   >
-                    <Check size={15} className="mt-0.5 shrink-0 text-teal-400" />
+                    <Check size={15} className="mt-0.5 shrink-0 text-sky-600" />
                     <div>
-                      <strong className="text-[#eef9fa]">{feature.name}:</strong> {feature.expected}
+                      <strong className="text-slate-900">{feature.name}:</strong> {feature.expected}
                     </div>
                   </li>
                 ))}
@@ -1308,7 +1277,7 @@ function CraftyApp({ page }) {
                     setCraftId(craft.id);
                     navigate('home');
                   }}
-                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-teal-400 to-sky-400 px-5 py-3 text-xs font-bold text-[#05181e] hover:brightness-105"
+                  className="inline-flex items-center gap-2 rounded-lg bg-sky-600 px-5 py-2.5 text-xs font-semibold text-white hover:bg-sky-700"
                 >
                   Verify this craft
                   <ArrowRight size={14} />
@@ -1317,7 +1286,7 @@ function CraftyApp({ page }) {
                   href={craft.registrySource}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-[#225c67] bg-[#0b2a33] px-4 py-3 text-xs font-semibold text-teal-200 hover:bg-[#103842]"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-sky-300 bg-white px-4 py-2.5 text-xs font-semibold text-slate-800 hover:bg-sky-50"
                 >
                   Official IP India GI PDF
                   <ExternalLink size={13} />
@@ -1326,21 +1295,21 @@ function CraftyApp({ page }) {
             </div>
           </div>
 
-          <div className="crafty-card rounded-2xl p-6">
+          <div className="crafty-card rounded-xl p-6">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <h2 className="font-serif text-xl font-bold text-[#f0f9fa]">
+              <h2 className="font-serif text-xl font-bold text-slate-900">
                 Verified GI Artisan Guilds for {craft.name}
               </h2>
               <button
                 type="button"
                 onClick={() => navigate('artisans')}
-                className="text-xs font-semibold text-sky-300 hover:underline"
+                className="text-xs font-semibold text-sky-700 hover:underline"
               >
                 Open full Artisan Directory →
               </button>
             </div>
             {detailArtisans.length === 0 ? (
-              <p className="mt-2 text-xs text-[#89b3bc]">
+              <p className="mt-2 text-xs text-slate-600">
                 No guild listed specifically for this craft yet. Browse all approved guilds in the
                 Artisan Directory.
               </p>
@@ -1349,15 +1318,15 @@ function CraftyApp({ page }) {
                 {detailArtisans.map((g) => (
                   <div
                     key={g.id}
-                    className="rounded-xl border border-[#1b4e57] bg-[#06181f] p-4 text-xs"
+                    className="rounded-lg border border-sky-200 bg-sky-50/50 p-4 text-xs"
                   >
                     <div className="flex items-center justify-between gap-2">
-                      <strong className="text-sm text-[#eef9fa]">{g.guildName}</strong>
-                      <span className="rounded-full bg-teal-500/15 px-2 py-0.5 text-[10px] font-semibold text-teal-300">
+                      <strong className="text-sm text-slate-900">{g.guildName}</strong>
+                      <span className="font-mono text-[11px] font-semibold text-sky-700">
                         {g.giAuthorizedNo}
                       </span>
                     </div>
-                    <p className="mt-1.5 text-[#9bc2c8]">{g.workshopAddress}</p>
+                    <p className="mt-1 text-slate-600">{g.workshopAddress}</p>
                   </div>
                 ))}
               </div>
@@ -1384,25 +1353,25 @@ function CraftyApp({ page }) {
       {/* SAVED & HISTORY PAGE */}
       {page === 'history' && (
         <section className="space-y-8">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-sky-300">
+          <div className="border-b border-sky-300 pb-4">
+            <p className="text-xs font-semibold uppercase tracking-wider text-sky-700">
               Saved Workspace
             </p>
-            <h1 className="mt-1 font-serif text-3xl font-bold text-[#f0f9fa]">
+            <h1 className="mt-1 font-serif text-3xl font-bold text-slate-900">
               Saved Crafts &amp; Verification History
             </h1>
             {!account && (
-              <p className="mt-2 text-xs text-[#9ac2c9]">
+              <p className="mt-1.5 text-xs text-slate-600">
                 Sign in to sync your saved crafts and verification records across devices.
               </p>
             )}
           </div>
 
-          <div className="crafty-card rounded-2xl p-5 sm:p-6">
+          <div className="crafty-card rounded-xl p-5 sm:p-6">
             <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2">
-                <Clock3 size={18} className="text-sky-300" />
-                <h2 className="font-serif text-xl font-bold text-[#f0f9fa]">
+                <Clock3 size={18} className="text-sky-600" />
+                <h2 className="font-serif text-xl font-bold text-slate-900">
                   Recent Verifications ({history.length})
                 </h2>
               </div>
@@ -1410,7 +1379,7 @@ function CraftyApp({ page }) {
                 <button
                   type="button"
                   onClick={handleClearHistory}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-rose-500/30 bg-rose-950/40 px-3 py-1.5 text-xs font-semibold text-rose-200 hover:bg-rose-950/70"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-rose-300 bg-rose-50 px-3 py-1.5 text-xs font-semibold text-rose-700 hover:bg-rose-100"
                 >
                   <Trash2 size={13} /> Clear all
                 </button>
@@ -1418,16 +1387,16 @@ function CraftyApp({ page }) {
             </div>
 
             {history.length === 0 ? (
-              <p className="rounded-xl border border-dashed border-[#1f535c] p-6 text-center text-xs text-[#89b3bc]">
+              <p className="rounded-lg border border-dashed border-sky-300 p-6 text-center text-xs text-slate-500">
                 No scans recorded yet. Upload a craft photo on the Verify Craft page to create your
                 first record.
               </p>
             ) : (
-              <div className="grid gap-3 md:grid-cols-2">
+              <div className="divide-y divide-sky-100">
                 {history.map((item) => (
                   <div
                     key={item.id}
-                    className="flex items-center justify-between gap-3 rounded-xl border border-[#1b4e57] bg-[#06181f] p-3.5"
+                    className="flex flex-wrap items-center justify-between gap-3 py-3.5 first:pt-0 last:pb-0"
                   >
                     <div className="flex min-w-0 items-center gap-3">
                       {item.uploadedImageUrl && (
@@ -1438,13 +1407,13 @@ function CraftyApp({ page }) {
                         />
                       )}
                       <div className="min-w-0">
-                        <p className="truncate text-sm font-semibold text-[#f0f9fa]">
+                        <p className="truncate text-sm font-semibold text-slate-900">
                           {item.craftName}
                         </p>
-                        <p className="truncate text-xs text-teal-300">
+                        <p className="truncate text-xs text-sky-700">
                           {item.verdict} · {item.confidence}%
                         </p>
-                        <p className="truncate font-mono text-[10px] text-[#7ca6ae]">
+                        <p className="truncate font-mono text-[10px] text-slate-500">
                           {item.certificateCode || 'Local check'}
                         </p>
                       </div>
@@ -1453,7 +1422,7 @@ function CraftyApp({ page }) {
                       <button
                         type="button"
                         onClick={() => setCertificateModalScan(item)}
-                        className="rounded-lg border border-[#225c67] bg-[#0c2d37] px-2.5 py-1.5 text-[11px] font-semibold text-sky-200 hover:bg-[#12404b]"
+                        className="rounded-lg border border-sky-300 bg-sky-50 px-2.5 py-1.5 text-[11px] font-semibold text-sky-800 hover:bg-sky-100"
                       >
                         Certificate
                       </button>
@@ -1461,7 +1430,7 @@ function CraftyApp({ page }) {
                         type="button"
                         disabled={escalatingId === item.id || item.reviewStatus === 'escalated'}
                         onClick={() => handleEscalateScan(item)}
-                        className="rounded-lg border border-[#1f535c] bg-[#072028] px-2.5 py-1.5 text-[11px] font-semibold text-teal-300 hover:bg-[#0d333d] disabled:opacity-60"
+                        className="rounded-lg border border-sky-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 hover:bg-sky-50 disabled:opacity-60"
                       >
                         {item.reviewStatus === 'escalated'
                           ? 'In Review'
@@ -1477,7 +1446,7 @@ function CraftyApp({ page }) {
                         type="button"
                         onClick={() => handleDeleteScan(item.id)}
                         aria-label="Delete scan"
-                        className="rounded-lg p-1.5 text-[#88b2ba] hover:text-rose-300"
+                        className="rounded-lg p-1.5 text-slate-400 hover:text-rose-600"
                       >
                         <Trash2 size={14} />
                       </button>
@@ -1488,16 +1457,16 @@ function CraftyApp({ page }) {
             )}
           </div>
 
-          <div className="crafty-card rounded-2xl p-5 sm:p-6">
+          <div className="crafty-card rounded-xl p-5 sm:p-6">
             <div className="mb-4 flex items-center gap-2">
-              <Heart size={18} className="text-sky-300" />
-              <h2 className="font-serif text-xl font-bold text-[#f0f9fa]">
+              <Heart size={18} className="text-sky-600" />
+              <h2 className="font-serif text-xl font-bold text-slate-900">
                 Saved Crafts ({favorites.length})
               </h2>
             </div>
 
             {favorites.length === 0 ? (
-              <p className="rounded-xl border border-dashed border-[#1f535c] p-6 text-center text-xs text-[#89b3bc]">
+              <p className="rounded-lg border border-dashed border-sky-300 p-6 text-center text-xs text-slate-500">
                 You haven&apos;t saved any crafts yet. Tap the heart icon in the Craft Library.
               </p>
             ) : (
@@ -1507,18 +1476,18 @@ function CraftyApp({ page }) {
                   .map((item) => (
                     <div
                       key={item.id}
-                      className="flex items-center justify-between gap-3 rounded-xl border border-[#1b4e57] bg-[#06181f] p-3"
+                      className="flex items-center justify-between gap-3 rounded-lg border border-sky-200 bg-sky-50/50 p-3"
                     >
                       <div className="min-w-0">
-                        <p className="truncate text-sm font-semibold text-[#f0f9fa]">{item.name}</p>
-                        <p className="truncate text-xs text-[#88b2ba]">
+                        <p className="truncate text-sm font-semibold text-slate-900">{item.name}</p>
+                        <p className="truncate text-xs text-slate-500">
                           {item.district}, {item.state}
                         </p>
                       </div>
                       <button
                         type="button"
                         onClick={() => routerNavigate(`/craft/${item.id}`)}
-                        className="shrink-0 rounded-lg bg-[#0e343d] px-3 py-1.5 text-xs font-semibold text-teal-200"
+                        className="shrink-0 rounded-md bg-sky-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-sky-700"
                       >
                         Open
                       </button>
@@ -1533,16 +1502,16 @@ function CraftyApp({ page }) {
       {/* VERIFY CERTIFICATE PAGE */}
       {page === 'certificate' && (
         <section className="mx-auto max-w-2xl space-y-6">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-sky-300">
+          <div className="border-b border-sky-300 pb-4">
+            <p className="text-xs font-semibold uppercase tracking-wider text-sky-700">
               Public Record Lookup
             </p>
-            <h1 className="mt-1 font-serif text-3xl font-bold text-[#f0f9fa]">
+            <h1 className="mt-1 font-serif text-3xl font-bold text-slate-900">
               Verify a Crafty Certificate
             </h1>
-            <p className="mt-2 text-sm text-[#9ac2c9]">
+            <p className="mt-2 text-sm text-slate-600">
               Enter a Crafty certificate ID generated after a scan (for example,{' '}
-              <code className="rounded bg-[#0d313a] px-1.5 py-0.5 text-teal-300">
+              <code className="rounded bg-white px-1.5 py-0.5 font-mono text-sky-700">
                 CRFT-PAS-2026-12345
               </code>
               ) to look up its stored GI report.
@@ -1554,48 +1523,48 @@ function CraftyApp({ page }) {
               e.preventDefault();
               handleLookupCertificate();
             }}
-            className="crafty-card flex flex-col gap-3 rounded-2xl p-5 sm:flex-row"
+            className="crafty-card flex flex-col gap-3 rounded-xl p-5 sm:flex-row"
           >
             <input
               value={certQuery}
               onChange={(e) => setCertQuery(e.target.value)}
               placeholder="Enter certificate ID (CRFT-...)"
-              className="flex-1 rounded-xl border border-[#1d545d] bg-[#06181f] px-4 py-3 text-sm text-[#edf8fa] placeholder:text-[#658f97]"
+              className="flex-1 rounded-lg border border-sky-300 bg-sky-50/40 px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400"
             />
             <button
               type="submit"
               disabled={certLoading}
-              className="rounded-xl bg-gradient-to-r from-teal-400 to-sky-400 px-6 py-3 text-sm font-bold text-[#05181e] hover:brightness-105 disabled:opacity-60"
+              className="rounded-lg bg-sky-600 px-6 py-2.5 text-sm font-semibold text-white hover:bg-sky-700 disabled:opacity-60"
             >
               {certLoading ? 'Checking...' : 'Verify ID'}
             </button>
           </form>
 
           {certError && (
-            <p className="rounded-xl border border-rose-500/40 bg-rose-950/40 p-4 text-xs text-rose-200">
+            <p className="rounded-lg border border-rose-300 bg-rose-50 p-4 text-xs text-rose-700">
               {certError}
             </p>
           )}
 
           {certResult && (
-            <div className="crafty-card rounded-2xl p-6">
+            <div className="crafty-card rounded-xl p-6">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-300">
+                <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-700">
                   <ShieldCheck size={16} />
                   Verified Crafty Record
                 </span>
-                <span className="font-mono text-xs text-sky-300">{certResult.certificateCode}</span>
+                <span className="font-mono text-xs text-slate-600">{certResult.certificateCode}</span>
               </div>
-              <h2 className="mt-3 font-serif text-2xl font-bold text-[#f0f9fa]">
+              <h2 className="mt-3 font-serif text-2xl font-bold text-slate-900">
                 {certResult.craftName}
               </h2>
-              <p className="mt-1 text-xs text-[#9dc4ca]">
+              <p className="mt-1 text-xs text-slate-600">
                 {certResult.district}, {certResult.state} · GI #{certResult.giNumber} (
                 {certResult.giYear})
               </p>
-              <div className="mt-4 flex items-center justify-between rounded-xl border border-[#1d5059] bg-[#06181f] p-4">
-                <span className="text-sm font-semibold text-[#eef9fa]">{certResult.verdict}</span>
-                <span className="text-xl font-bold text-sky-300">{certResult.overallScore}%</span>
+              <div className="mt-4 flex items-center justify-between border-y border-sky-100 py-3">
+                <span className="text-sm font-semibold text-slate-900">{certResult.verdict}</span>
+                <span className="text-xl font-bold text-sky-700">{certResult.overallScore}%</span>
               </div>
               <button
                 type="button"
@@ -1605,7 +1574,7 @@ function CraftyApp({ page }) {
                     confidence: certResult.overallScore,
                   })
                 }
-                className="mt-4 inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-teal-400 to-sky-400 px-4 py-2 text-xs font-bold text-[#05181e] hover:brightness-105"
+                className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-sky-600 px-4 py-2 text-xs font-semibold text-white hover:bg-sky-700"
               >
                 <Award size={14} />
                 Open Printable Certificate
@@ -1618,25 +1587,25 @@ function CraftyApp({ page }) {
       {/* ACCOUNT / AUTH PAGE */}
       {page === 'auth' && (
         <section className="mx-auto max-w-3xl">
-          <div className="crafty-card grid overflow-hidden rounded-3xl md:grid-cols-[0.9fr_1.1fr]">
-            <div className="flex flex-col justify-between bg-gradient-to-br from-[#0e3947] to-[#082423] p-7">
+          <div className="crafty-card grid overflow-hidden rounded-xl md:grid-cols-[0.9fr_1.1fr]">
+            <div className="flex flex-col justify-between bg-black p-7 text-white">
               <div>
-                <CraftyLogo size={44} subtitle="Account & Sync" />
-                <h1 className="mt-8 font-serif text-3xl font-bold text-[#f0f9fa]">
+                <CraftyLogo size={42} tone="light" />
+                <h1 className="mt-8 font-serif text-3xl font-bold text-white">
                   Save your Crafty checks.
                 </h1>
-                <p className="mt-3 text-xs leading-6 text-[#a4ccd1]">
+                <p className="mt-3 text-xs leading-6 text-neutral-300">
                   Create a Crafty account to save favorite crafts and keep your verification
                   certificates synced across devices.
                 </p>
               </div>
-              <p className="mt-6 text-[11px] text-[#7ca6ae]">
+              <p className="mt-6 text-[11px] text-neutral-400">
                 Passwords are salted and hashed securely on the Crafty server.
               </p>
             </div>
 
-            <div className="p-6 sm:p-8">
-              <div className="mb-6 flex gap-2 border-b border-[#194750]">
+            <div className="bg-white p-6 sm:p-8">
+              <div className="mb-6 flex gap-2 border-b border-sky-200">
                 <button
                   type="button"
                   onClick={() => {
@@ -1645,8 +1614,8 @@ function CraftyApp({ page }) {
                   }}
                   className={`flex-1 border-b-2 pb-2.5 text-sm font-semibold ${
                     authMode === 'login'
-                      ? 'border-sky-400 text-sky-300'
-                      : 'border-transparent text-[#85aeb6]'
+                      ? 'border-sky-600 text-sky-700'
+                      : 'border-transparent text-slate-500'
                   }`}
                 >
                   Sign in
@@ -1659,8 +1628,8 @@ function CraftyApp({ page }) {
                   }}
                   className={`flex-1 border-b-2 pb-2.5 text-sm font-semibold ${
                     authMode === 'register'
-                      ? 'border-sky-400 text-sky-300'
-                      : 'border-transparent text-[#85aeb6]'
+                      ? 'border-sky-600 text-sky-700'
+                      : 'border-transparent text-slate-500'
                   }`}
                 >
                   Register
@@ -1670,21 +1639,21 @@ function CraftyApp({ page }) {
               <form onSubmit={handleAuth} className="space-y-4">
                 {authMode === 'register' && (
                   <>
-                    <label className="block text-xs font-semibold text-[#9ac2c9]">
+                    <label className="block text-xs font-semibold text-slate-700">
                       Full Name
                       <input
                         required
                         name="name"
                         placeholder="e.g. Aanya Sharma"
-                        className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3.5 py-2.5 text-sm text-[#eef9fa]"
+                        className="mt-1.5 w-full rounded-lg border border-sky-300 bg-sky-50/40 px-3.5 py-2.5 text-sm text-slate-900"
                       />
                     </label>
-                    <label className="block text-xs font-semibold text-[#9ac2c9]">
+                    <label className="block text-xs font-semibold text-slate-700">
                       Account Role
                       <select
                         name="role"
                         defaultValue="buyer"
-                        className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3.5 py-2.5 text-sm text-[#eef9fa]"
+                        className="mt-1.5 w-full rounded-lg border border-sky-300 bg-sky-50/40 px-3.5 py-2.5 text-sm text-slate-900"
                       >
                         <option value="buyer">Buyer / Craft Explorer</option>
                         <option value="artisan">Artisan / Guild Representative</option>
@@ -1693,17 +1662,17 @@ function CraftyApp({ page }) {
                     </label>
                   </>
                 )}
-                <label className="block text-xs font-semibold text-[#9ac2c9]">
+                <label className="block text-xs font-semibold text-slate-700">
                   Email Address
                   <input
                     required
                     type="email"
                     name="email"
                     placeholder="you@example.com"
-                    className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3.5 py-2.5 text-sm text-[#eef9fa]"
+                    className="mt-1.5 w-full rounded-lg border border-sky-300 bg-sky-50/40 px-3.5 py-2.5 text-sm text-slate-900"
                   />
                 </label>
-                <label className="block text-xs font-semibold text-[#9ac2c9]">
+                <label className="block text-xs font-semibold text-slate-700">
                   Password
                   <input
                     required
@@ -1711,14 +1680,14 @@ function CraftyApp({ page }) {
                     type="password"
                     name="password"
                     placeholder="At least 6 characters"
-                    className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3.5 py-2.5 text-sm text-[#eef9fa]"
+                    className="mt-1.5 w-full rounded-lg border border-sky-300 bg-sky-50/40 px-3.5 py-2.5 text-sm text-slate-900"
                   />
                 </label>
 
                 {authMessage && (
                   <p
                     role="alert"
-                    className="rounded-xl border border-rose-500/40 bg-rose-950/40 p-3 text-xs text-rose-200"
+                    className="rounded-lg border border-rose-300 bg-rose-50 p-3 text-xs text-rose-700"
                   >
                     {authMessage}
                   </p>
@@ -1727,7 +1696,7 @@ function CraftyApp({ page }) {
                 <button
                   type="submit"
                   disabled={authBusy}
-                  className="w-full rounded-xl bg-gradient-to-r from-teal-400 to-sky-400 py-3 text-sm font-bold text-[#05181e] transition hover:brightness-105 disabled:opacity-60"
+                  className="w-full rounded-lg bg-sky-600 py-3 text-sm font-semibold text-white transition hover:bg-sky-700 disabled:opacity-60"
                 >
                   {authBusy
                     ? 'Please wait...'

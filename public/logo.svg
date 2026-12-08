@@ -1,20 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
   <defs>
-    <linearGradient id="craftyBg" x1="10" y1="10" x2="110" y2="110" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0f4c68"/>
-      <stop offset="52%" stop-color="#0e4f4b"/>
-      <stop offset="100%" stop-color="#0a332b"/>
+    <linearGradient id="shieldBg" x1="16" y1="10" x2="104" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
     </linearGradient>
-    <linearGradient id="craftyGold" x1="25" y1="20" x2="95" y2="100" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f6d57a"/>
+    <linearGradient id="skyTrim" x1="20" y1="14" x2="100" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc"/>
       <stop offset="55%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0284c7"/>
     </linearGradient>
   </defs>
-  <rect x="6" y="6" width="108" height="108" rx="28" fill="url(#craftyBg)" stroke="#2aa89b" stroke-width="3"/>
-  <circle cx="60" cy="60" r="42" stroke="url(#craftyGold)" stroke-width="1.75" stroke-dasharray="4 4" opacity="0.85"/>
-  <path d="M60 22C68 35 76 42 94 46C78 55 74 66 76 86C65 76 55 76 44 86C46 66 42 55 26 46C44 42 52 35 60 22Z" fill="#08242c" stroke="#f2be66" stroke-width="2.4" stroke-linejoin="round"/>
-  <path d="M60 36L78 57L60 78L42 57L60 36Z" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round" opacity="0.9"/>
-  <circle cx="60" cy="57" r="11" fill="#0d3b3e" stroke="#2dd4bf" stroke-width="2"/>
-  <path d="M54.5 57.2L58.4 61.1L66 53.3" stroke="#f2be66" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Superhero Crest Shield -->
+  <path
+    d="M60 8L104 24V57C104 83.5 84.5 103.5 60 112C35.5 103.5 16 83.5 16 57V24L60 8Z"
+    fill="url(#shieldBg)"
+    stroke="url(#skyTrim)"
+    stroke-width="4.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M60 16L95 29V57C95 78.5 79.2 95.2 60 102.6C40.8 95.2 25 78.5 25 57V29L60 16Z"
+    fill="#091526"
+    stroke="#38bdf8"
+    stroke-width="1.5"
+    stroke-opacity="0.45"
+    stroke-linejoin="round"
+  />
+  <!-- Bold Heroic "C" Emblem -->
+  <path
+    d="M78 44.5L69.5 36.5C65.8 34.5 61.5 33.8 57 34.2C43.2 35.6 34 45.8 34 59C34 72.5 43.4 82.8 57.5 84C62.2 84.4 66.6 83.4 70.4 81.2L78 73.2L68.2 66.5C65.6 69.2 62.2 70.6 58.2 70.4C51.4 70.1 47 65.5 47 59C47 52.4 51.5 47.8 58.3 47.6C62.4 47.5 65.8 49 68.4 51.8L78 44.5Z"
+    fill="url(#skyTrim)"
+  />
+  <!-- Sharp Inner Wing Highlight -->
+  <path
+    d="M42 59C42 48.5 49 41.2 59 41L56.2 44.8C49.5 45.6 45 51.2 45 59C45 66.8 49.5 72.4 56.2 73.2L59 77C49 76.8 42 69.5 42 59Z"
+    fill="#e0f2fe"
+    opacity="0.85"
+  />
 </svg>

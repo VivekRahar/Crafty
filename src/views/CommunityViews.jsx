@@ -124,15 +124,15 @@ export function ArtisansDirectoryPage({ crafts, account }) {
 
   return (
     <section className="space-y-6">
-      <div className="flex flex-wrap items-end justify-between gap-4">
+      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-sky-300 pb-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-sky-300">
+          <p className="text-xs font-semibold uppercase tracking-wider text-sky-700">
             GI-Authorized Cooperatives
           </p>
-          <h1 className="mt-1 font-serif text-3xl font-bold text-[#f0f9fa]">
+          <h1 className="mt-1 font-serif text-3xl font-bold text-slate-900">
             Verified Artisan Directory
           </h1>
-          <p className="mt-1 text-xs text-[#9ac2c9]">
+          <p className="mt-1 text-xs text-slate-600">
             Search handloom societies, craft clusters, and GI-authorized artisan guilds across India.
           </p>
         </div>
@@ -143,7 +143,7 @@ export function ArtisansDirectoryPage({ crafts, account }) {
             setFormMsg('');
             setFormError('');
           }}
-          className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-teal-400 to-sky-400 px-4 py-2.5 text-xs font-bold text-[#05181e] hover:brightness-105"
+          className="inline-flex items-center gap-1.5 rounded-lg bg-sky-600 px-4 py-2.5 text-xs font-semibold text-white hover:bg-sky-700"
         >
           <Plus size={15} />
           {showForm ? 'Close Application Form' : 'Register Your GI Guild'}
@@ -151,33 +151,33 @@ export function ArtisansDirectoryPage({ crafts, account }) {
       </div>
 
       {formMsg && (
-        <div className="rounded-xl border border-teal-500/40 bg-teal-950/40 p-3.5 text-xs text-teal-200">
+        <div className="rounded-lg border border-sky-400 bg-sky-50 p-3.5 text-xs font-medium text-sky-900">
           {formMsg}
         </div>
       )}
 
       {showForm && (
-        <form onSubmit={handleApply} className="crafty-card space-y-4 rounded-2xl p-5 sm:p-6">
-          <h2 className="font-serif text-xl font-bold text-[#f0f9fa]">
+        <form onSubmit={handleApply} className="crafty-card space-y-4 rounded-xl p-5 sm:p-6">
+          <h2 className="font-serif text-xl font-bold text-slate-900">
             Apply for Crafty Verified Guild Listing
           </h2>
           <div className="grid gap-3 sm:grid-cols-2">
-            <label className="block text-xs font-semibold text-[#9ac2c9]">
+            <label className="block text-xs font-semibold text-slate-700">
               Guild / Cooperative Name
               <input
                 required
                 name="guildName"
                 placeholder="e.g. Banaras Handloom Bunkar Samiti"
-                className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-sm text-[#eef9fa]"
+                className="mt-1.5 w-full rounded-lg border border-sky-300 bg-sky-50/40 px-3 py-2 text-sm text-slate-900"
               />
             </label>
-            <label className="block text-xs font-semibold text-[#9ac2c9]">
-              ODOP Craft Category
+            <label className="block text-xs font-semibold text-slate-700">
+              Craft Category
               <select
                 required
                 name="craftId"
                 defaultValue="paintings-art-gallery"
-                className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-sm text-[#eef9fa]"
+                className="mt-1.5 w-full rounded-lg border border-sky-300 bg-sky-50/40 px-3 py-2 text-sm text-slate-900"
               >
                 <option value="paintings-art-gallery">
                   Paintings (Art / Anime / Series Photos)
@@ -191,64 +191,63 @@ export function ArtisansDirectoryPage({ crafts, account }) {
                   ))}
               </select>
             </label>
-            <label className="block text-xs font-semibold text-[#9ac2c9]">
+            <label className="block text-xs font-semibold text-slate-700">
               GI Authorized User Number
               <input
                 required
                 name="giAuthorizedNo"
                 placeholder="e.g. GI-AU-0099-401"
-                className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-sm text-[#eef9fa]"
+                className="mt-1.5 w-full rounded-lg border border-sky-300 bg-sky-50/40 px-3 py-2 text-sm text-slate-900"
               />
             </label>
-            <label className="block text-xs font-semibold text-[#9ac2c9]">
+            <label className="block text-xs font-semibold text-slate-700">
               Contact Email
               <input
                 type="email"
                 name="contactEmail"
                 defaultValue={account?.email || ''}
                 placeholder="guild@example.org"
-                className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-sm text-[#eef9fa]"
+                className="mt-1.5 w-full rounded-lg border border-sky-300 bg-sky-50/40 px-3 py-2 text-sm text-slate-900"
               />
             </label>
-            <label className="block text-xs font-semibold text-[#9ac2c9]">
+            <label className="block text-xs font-semibold text-slate-700">
               State (Optional)
               <input
                 name="state"
                 placeholder="Defaults to craft state"
-                className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-sm text-[#eef9fa]"
+                className="mt-1.5 w-full rounded-lg border border-sky-300 bg-sky-50/40 px-3 py-2 text-sm text-slate-900"
               />
             </label>
-            <label className="block text-xs font-semibold text-[#9ac2c9]">
+            <label className="block text-xs font-semibold text-slate-700">
               District / City (Optional)
               <input
                 name="district"
                 placeholder="Defaults to craft district"
-                className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-sm text-[#eef9fa]"
+                className="mt-1.5 w-full rounded-lg border border-sky-300 bg-sky-50/40 px-3 py-2 text-sm text-slate-900"
               />
             </label>
           </div>
-          <label className="block text-xs font-semibold text-[#9ac2c9]">
+          <label className="block text-xs font-semibold text-slate-700">
             Workshop / Cluster Address
             <input
               required
               name="workshopAddress"
               placeholder="Street, Cluster, District, State, PIN"
-              className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-sm text-[#eef9fa]"
+              className="mt-1.5 w-full rounded-lg border border-sky-300 bg-sky-50/40 px-3 py-2 text-sm text-slate-900"
             />
           </label>
-          <label className="block text-xs font-semibold text-[#9ac2c9]">
+          <label className="block text-xs font-semibold text-slate-700">
             Specialties (comma-separated)
             <input
               name="specialties"
               placeholder="e.g. Hand-spun warp, Natural indigo, Kadhua weave"
-              className="mt-1.5 w-full rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-sm text-[#eef9fa]"
+              className="mt-1.5 w-full rounded-lg border border-sky-300 bg-sky-50/40 px-3 py-2 text-sm text-slate-900"
             />
           </label>
 
-          {/* Product Photo Upload */}
           <div>
             <div className="mb-1.5 flex items-center justify-between">
-              <span className="text-xs font-semibold text-[#9ac2c9]">
+              <span className="text-xs font-semibold text-slate-700">
                 Sample Product Photo (Optional)
               </span>
               {productPhoto && (
@@ -258,7 +257,7 @@ export function ArtisansDirectoryPage({ crafts, account }) {
                     setProductPhoto(null);
                     if (photoInputRef.current) photoInputRef.current.value = '';
                   }}
-                  className="text-xs text-sky-300 hover:underline"
+                  className="text-xs font-medium text-sky-700 hover:underline"
                 >
                   Remove photo
                 </button>
@@ -272,32 +271,30 @@ export function ArtisansDirectoryPage({ crafts, account }) {
                 e.preventDefault();
                 handlePhotoSelect(e.dataTransfer.files?.[0]);
               }}
-              className="flex w-full items-center gap-4 rounded-xl border-2 border-dashed border-[#205862] bg-[#06181f] p-3.5 text-left transition hover:border-sky-400/70"
+              className="flex w-full items-center gap-4 rounded-lg border-2 border-dashed border-sky-300 bg-sky-50/50 p-3.5 text-left transition hover:border-sky-500"
             >
               {productPhoto ? (
                 <>
                   <img
                     src={productPhoto.url}
                     alt="Guild product preview"
-                    className="h-16 w-20 shrink-0 rounded-lg object-cover"
+                    className="h-16 w-20 shrink-0 rounded-md object-cover"
                   />
                   <div className="min-w-0">
-                    <p className="truncate text-xs font-semibold text-[#eef9fa]">
+                    <p className="truncate text-xs font-semibold text-slate-900">
                       {productPhoto.name}
                     </p>
-                    <p className="text-[11px] text-teal-300">Ready to upload with application</p>
+                    <p className="text-[11px] text-sky-700">Ready to upload with application</p>
                   </div>
                 </>
               ) : (
                 <>
-                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl border border-[#225c67] bg-[#0c2d37] text-sky-300">
-                    <ImagePlus size={19} />
-                  </span>
+                  <ImagePlus size={20} className="shrink-0 text-sky-600" />
                   <div>
-                    <p className="text-xs font-semibold text-[#eef9fa]">
+                    <p className="text-xs font-semibold text-slate-900">
                       Upload a photo of your craft or workshop product
                     </p>
-                    <p className="text-[11px] text-[#7ca6ae]">JPG, PNG, or WEBP · max 5 MB</p>
+                    <p className="text-[11px] text-slate-500">JPG, PNG, or WEBP · max 5 MB</p>
                   </div>
                 </>
               )}
@@ -312,7 +309,7 @@ export function ArtisansDirectoryPage({ crafts, account }) {
           </div>
 
           {formError && (
-            <p className="rounded-xl border border-rose-500/40 bg-rose-950/40 p-3 text-xs text-rose-200">
+            <p className="rounded-lg border border-rose-300 bg-rose-50 p-3 text-xs text-rose-700">
               {formError}
             </p>
           )}
@@ -320,26 +317,26 @@ export function ArtisansDirectoryPage({ crafts, account }) {
           <button
             type="submit"
             disabled={submitting}
-            className="rounded-xl bg-gradient-to-r from-teal-400 to-sky-400 px-6 py-2.5 text-xs font-bold text-[#05181e] hover:brightness-105 disabled:opacity-60"
+            className="rounded-lg bg-sky-600 px-6 py-2.5 text-xs font-semibold text-white hover:bg-sky-700 disabled:opacity-60"
           >
             {submitting ? 'Submitting...' : 'Submit Application'}
           </button>
         </form>
       )}
 
-      {/* Search & Filter Bar */}
-      <div className="crafty-card space-y-3 rounded-2xl p-4">
-        <div className="flex items-center gap-2.5 rounded-xl border border-[#1d545d] bg-[#06181f] px-3.5 py-2.5">
-          <Search size={16} className="text-[#7ca6ae]" />
+      {/* Search & Filter Controls */}
+      <div className="crafty-card space-y-3 rounded-xl p-4">
+        <div className="flex items-center gap-2.5 rounded-lg border border-sky-300 bg-sky-50/40 px-3.5 py-2">
+          <Search size={16} className="text-slate-500" />
           <input
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search by guild name, craft, district, state, or GI number..."
-            className="w-full bg-transparent text-sm text-[#edf8fa] outline-none placeholder:text-[#658f97]"
+            className="w-full bg-transparent text-sm text-slate-900 outline-none placeholder:text-slate-400"
           />
           {searchQuery && (
             <button type="button" onClick={() => setSearchQuery('')} aria-label="Clear search">
-              <X size={15} className="text-[#8ab4bc]" />
+              <X size={15} className="text-slate-500" />
             </button>
           )}
         </div>
@@ -348,7 +345,7 @@ export function ArtisansDirectoryPage({ crafts, account }) {
           <select
             value={stateFilter}
             onChange={(e) => setStateFilter(e.target.value)}
-            className="rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-xs text-[#e6f5f7]"
+            className="rounded-lg border border-sky-300 bg-white px-3 py-2 text-xs text-slate-800"
           >
             <option>All states</option>
             {states.map((st) => (
@@ -359,7 +356,7 @@ export function ArtisansDirectoryPage({ crafts, account }) {
           <select
             value={categoryFilter}
             onChange={(e) => setCategoryFilter(e.target.value)}
-            className="rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-xs text-[#e6f5f7]"
+            className="rounded-lg border border-sky-300 bg-white px-3 py-2 text-xs text-slate-800"
           >
             <option>All categories</option>
             {categories.map((cat) => (
@@ -370,7 +367,7 @@ export function ArtisansDirectoryPage({ crafts, account }) {
           <select
             value={craftFilter}
             onChange={(e) => setCraftFilter(e.target.value)}
-            className="rounded-xl border border-[#1d545d] bg-[#06181f] px-3 py-2.5 text-xs text-[#e6f5f7]"
+            className="rounded-lg border border-sky-300 bg-white px-3 py-2 text-xs text-slate-800"
           >
             <option>All crafts</option>
             {craftNames.map((name) => (
@@ -381,11 +378,11 @@ export function ArtisansDirectoryPage({ crafts, account }) {
       </div>
 
       {loading ? (
-        <div className="crafty-card rounded-2xl p-8 text-center text-sm text-[#89b3bc]">
+        <div className="crafty-card rounded-xl p-8 text-center text-sm text-slate-600">
           Loading artisan guilds...
         </div>
       ) : filtered.length === 0 ? (
-        <div className="crafty-card rounded-2xl p-8 text-center text-sm text-[#89b3bc]">
+        <div className="crafty-card rounded-xl p-8 text-center text-sm text-slate-600">
           No verified guilds match your filters. Try clearing the search or choosing All states.
         </div>
       ) : (
@@ -397,19 +394,19 @@ export function ArtisansDirectoryPage({ crafts, account }) {
               : linkedCraft?.imageUrl || linkedCraft?.heroImage || '';
 
             return (
-              <article key={guild.id} className="crafty-card overflow-hidden rounded-2xl">
+              <article key={guild.id} className="crafty-card overflow-hidden rounded-xl">
                 {cardImage && (
-                  <div className="relative h-40 overflow-hidden border-b border-[#194750]">
+                  <div className="relative h-44 border-b border-sky-200">
                     <img
                       src={cardImage}
                       alt={`${guild.guildName} product`}
                       className="h-full w-full object-cover"
                     />
-                    <span className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full border border-teal-400/35 bg-[#06181f]/85 px-2.5 py-0.5 text-[10px] font-semibold text-teal-200 backdrop-blur-sm">
-                      <ShieldCheck size={11} /> {guild.giAuthorizedNo}
+                    <span className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-md bg-black/80 px-2.5 py-1 text-[10px] font-semibold text-white">
+                      <ShieldCheck size={11} className="text-sky-400" /> {guild.giAuthorizedNo}
                     </span>
                     {linkedCraft?.type && (
-                      <span className="absolute right-3 top-3 rounded-full border border-sky-400/30 bg-[#06181f]/85 px-2.5 py-0.5 text-[10px] font-semibold text-sky-200 backdrop-blur-sm">
+                      <span className="absolute right-3 top-3 rounded-md bg-white/95 px-2.5 py-1 text-[10px] font-semibold text-slate-800">
                         {linkedCraft.type}
                       </span>
                     )}
@@ -417,34 +414,28 @@ export function ArtisansDirectoryPage({ crafts, account }) {
                 )}
 
                 <div className="p-5">
-                  <h3 className="font-serif text-xl font-bold text-[#f0f9fa]">
+                  <h3 className="font-serif text-xl font-bold text-slate-900">
                     {guild.guildName}
                   </h3>
-                  <p className="text-xs font-medium text-sky-300">{guild.craftName}</p>
+                  <p className="text-xs font-semibold text-sky-700">{guild.craftName}</p>
 
-                  <p className="mt-3 flex items-start gap-1.5 text-xs text-[#a4ccd1]">
-                    <MapPin size={14} className="mt-0.5 shrink-0 text-teal-300" />
+                  <p className="mt-3 flex items-start gap-1.5 text-xs text-slate-600">
+                    <MapPin size={14} className="mt-0.5 shrink-0 text-sky-600" />
                     <span>{guild.workshopAddress}</span>
                   </p>
 
                   {guild.contactEmail && (
-                    <p className="mt-1.5 flex items-center gap-1.5 text-xs text-[#89b3bc]">
-                      <Mail size={13} className="text-sky-300" />
+                    <p className="mt-1.5 flex items-center gap-1.5 text-xs text-slate-600">
+                      <Mail size={13} className="text-sky-600" />
                       <span>{guild.contactEmail}</span>
                     </p>
                   )}
 
                   {Array.isArray(guild.specialties) && guild.specialties.length > 0 && (
-                    <div className="mt-3 flex flex-wrap gap-1.5">
-                      {guild.specialties.map((sp) => (
-                        <span
-                          key={sp}
-                          className="rounded-md border border-[#1b4e57] bg-[#06181f] px-2 py-0.5 text-[10px] text-[#c5e6ea]"
-                        >
-                          {sp}
-                        </span>
-                      ))}
-                    </div>
+                    <p className="mt-3 border-t border-sky-100 pt-2.5 text-[11px] text-slate-600">
+                      <strong className="text-slate-800">Specialties:</strong>{' '}
+                      {guild.specialties.join(' · ')}
+                    </p>
                   )}
                 </div>
               </article>
@@ -518,19 +509,19 @@ export function AdminExpertPage({ account, onRoleUpdated, onOpenAuth }) {
 
   if (!account) {
     return (
-      <section className="crafty-card mx-auto max-w-xl rounded-3xl p-8 text-center">
-        <ShieldAlert className="mx-auto text-sky-300" size={36} />
-        <h1 className="mt-4 font-serif text-2xl font-bold text-[#f0f9fa]">
+      <section className="crafty-card mx-auto max-w-xl rounded-xl p-8 text-center">
+        <ShieldAlert className="mx-auto text-sky-600" size={34} />
+        <h1 className="mt-4 font-serif text-2xl font-bold text-slate-900">
           GI Review &amp; Admin Portal
         </h1>
-        <p className="mt-2 text-sm text-[#9ac2c9]">
+        <p className="mt-2 text-sm text-slate-600">
           Sign in with a GI Reviewer account to check escalated craft reports and approve artisan
           guild applications.
         </p>
         <button
           type="button"
           onClick={onOpenAuth}
-          className="mt-5 rounded-xl bg-gradient-to-r from-teal-400 to-sky-400 px-6 py-2.5 text-sm font-bold text-[#05181e]"
+          className="mt-5 rounded-lg bg-sky-600 px-6 py-2.5 text-sm font-semibold text-white hover:bg-sky-700"
         >
           Sign in / Register
         </button>
@@ -540,20 +531,20 @@ export function AdminExpertPage({ account, onRoleUpdated, onOpenAuth }) {
 
   if (!isExpert) {
     return (
-      <section className="crafty-card mx-auto max-w-xl rounded-3xl p-8 text-center">
-        <Users className="mx-auto text-sky-300" size={36} />
-        <h1 className="mt-4 font-serif text-2xl font-bold text-[#f0f9fa]">
-          Current Role: <span className="capitalize text-teal-300">{account.role}</span>
+      <section className="crafty-card mx-auto max-w-xl rounded-xl p-8 text-center">
+        <Users className="mx-auto text-sky-600" size={34} />
+        <h1 className="mt-4 font-serif text-2xl font-bold text-slate-900">
+          Current Role: <span className="capitalize text-sky-700">{account.role}</span>
         </h1>
-        <p className="mt-2 text-sm text-[#9ac2c9]">
-          The Review &amp; Admin Dashboard requires the <strong className="text-white">expert</strong>{' '}
+        <p className="mt-2 text-sm text-slate-600">
+          The Review &amp; Admin Dashboard requires the <strong className="text-slate-900">expert</strong>{' '}
           role. Switch to Reviewer Mode to inspect escalated scans and manage guild listings.
         </p>
-        {error && <p className="mt-3 text-xs text-rose-300">{error}</p>}
+        {error && <p className="mt-3 text-xs text-rose-600">{error}</p>}
         <button
           type="button"
           onClick={handleEnableExpertDemo}
-          className="mt-5 inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-teal-400 to-sky-400 px-6 py-2.5 text-sm font-bold text-[#05181e]"
+          className="mt-5 inline-flex items-center gap-2 rounded-lg bg-sky-600 px-6 py-2.5 text-sm font-semibold text-white hover:bg-sky-700"
         >
           <Sparkles size={15} />
           Switch to GI Reviewer Mode
@@ -564,42 +555,42 @@ export function AdminExpertPage({ account, onRoleUpdated, onOpenAuth }) {
 
   return (
     <section className="space-y-6">
-      <div className="flex flex-wrap items-end justify-between gap-4">
+      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-sky-300 pb-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-sky-300">
+          <p className="text-xs font-semibold uppercase tracking-wider text-sky-700">
             GI Review &amp; Guild Moderation
           </p>
-          <h1 className="mt-1 font-serif text-3xl font-bold text-[#f0f9fa]">
+          <h1 className="mt-1 font-serif text-3xl font-bold text-slate-900">
             Crafty Expert &amp; Admin Dashboard
           </h1>
         </div>
-        <span className="rounded-full border border-teal-400/35 bg-teal-500/15 px-3 py-1 text-xs font-semibold text-teal-200">
+        <span className="text-xs font-semibold text-sky-800">
           Signed in as Reviewer · {account.name}
         </span>
       </div>
 
       {error && (
-        <p className="rounded-xl border border-rose-500/40 bg-rose-950/40 p-3 text-xs text-rose-200">
+        <p className="rounded-lg border border-rose-300 bg-rose-50 p-3 text-xs text-rose-700">
           {error}
         </p>
       )}
 
       {loading || !overview ? (
-        <div className="crafty-card rounded-2xl p-8 text-center text-sm text-[#89b3bc]">
+        <div className="crafty-card rounded-xl p-8 text-center text-sm text-slate-600">
           Loading dashboard data...
         </div>
       ) : (
         <>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid divide-y divide-sky-200 rounded-xl border border-sky-300 bg-white sm:grid-cols-2 lg:grid-cols-5 lg:divide-x lg:divide-y-0">
             {[
-              ['Total Crafts', overview.stats.totalCrafts, 'text-[#f0f9fa]'],
-              ['Total Checks', overview.stats.totalScans, 'text-sky-300'],
-              ['Escalated Queue', overview.stats.escalatedPending, 'text-[#f2be66]'],
-              ['Approved Guilds', overview.stats.approvedArtisans, 'text-teal-300'],
-              ['Pending Guilds', overview.stats.pendingArtisans, 'text-amber-300'],
+              ['Total Crafts', overview.stats.totalCrafts, 'text-slate-900'],
+              ['Total Checks', overview.stats.totalScans, 'text-sky-700'],
+              ['Escalated Queue', overview.stats.escalatedPending, 'text-amber-700'],
+              ['Approved Guilds', overview.stats.approvedArtisans, 'text-emerald-700'],
+              ['Pending Guilds', overview.stats.pendingArtisans, 'text-amber-700'],
             ].map(([label, val, cls]) => (
-              <div key={label} className="crafty-card rounded-2xl p-4">
-                <span className="block text-[11px] uppercase tracking-wider text-[#7ca6ae]">
+              <div key={label} className="p-4">
+                <span className="block text-[11px] uppercase tracking-wider text-slate-500">
                   {label}
                 </span>
                 <strong className={`mt-1 block text-2xl font-bold ${cls}`}>{val}</strong>
@@ -607,23 +598,20 @@ export function AdminExpertPage({ account, onRoleUpdated, onOpenAuth }) {
             ))}
           </div>
 
-          <div className="crafty-card rounded-2xl p-5 sm:p-6">
-            <h2 className="flex items-center gap-2 font-serif text-xl font-bold text-[#f0f9fa]">
-              <AlertTriangle size={18} className="text-[#f2be66]" />
+          <div className="crafty-card rounded-xl p-5 sm:p-6">
+            <h2 className="flex items-center gap-2 font-serif text-xl font-bold text-slate-900">
+              <AlertTriangle size={18} className="text-amber-600" />
               Escalated Verification Queue ({overview.scansQueue.length})
             </h2>
             {overview.scansQueue.length === 0 ? (
-              <p className="mt-3 text-xs text-[#89b3bc]">
+              <p className="mt-3 text-xs text-slate-600">
                 No scans are waiting for review yet. Escalate any check from Verify Craft or
                 History.
               </p>
             ) : (
-              <div className="mt-4 space-y-3">
+              <div className="mt-4 divide-y divide-sky-100">
                 {overview.scansQueue.map((item) => (
-                  <div
-                    key={item.id}
-                    className="rounded-xl border border-[#1b4e57] bg-[#06181f] p-4"
-                  >
+                  <div key={item.id} className="py-4 first:pt-0 last:pb-0">
                     <div className="flex flex-wrap items-center justify-between gap-3">
                       <div className="flex items-center gap-3">
                         {item.uploadedImageUrl && (
@@ -634,14 +622,14 @@ export function AdminExpertPage({ account, onRoleUpdated, onOpenAuth }) {
                           />
                         )}
                         <div>
-                          <p className="font-serif text-base font-bold text-[#f0f9fa]">
+                          <p className="font-serif text-base font-bold text-slate-900">
                             {item.craftName} · {item.confidence}%
                           </p>
-                          <p className="font-mono text-[11px] text-sky-300">
+                          <p className="font-mono text-[11px] text-sky-700">
                             {item.certificateCode} · Status: {item.reviewStatus}
                           </p>
                           {item.escalationNotes && (
-                            <p className="mt-1 text-xs text-[#a4ccd1]">
+                            <p className="mt-1 text-xs text-slate-600">
                               Note: {item.escalationNotes}
                             </p>
                           )}
@@ -655,19 +643,19 @@ export function AdminExpertPage({ account, onRoleUpdated, onOpenAuth }) {
                             setNoteInputs((prev) => ({ ...prev, [item.id]: e.target.value }))
                           }
                           placeholder="Reviewer note..."
-                          className="rounded-lg border border-[#1d545d] bg-[#05141a] px-3 py-1.5 text-xs text-[#eef9fa]"
+                          className="rounded-lg border border-sky-300 bg-sky-50/40 px-3 py-1.5 text-xs text-slate-900"
                         />
                         <button
                           type="button"
                           onClick={() => handleReviewScan(item.id, 'expert_verified')}
-                          className="inline-flex items-center gap-1 rounded-lg bg-teal-400 px-3 py-1.5 text-xs font-bold text-[#05181e]"
+                          className="inline-flex items-center gap-1 rounded-lg bg-sky-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-sky-700"
                         >
                           <CheckCircle2 size={13} /> Verify Authentic
                         </button>
                         <button
                           type="button"
                           onClick={() => handleReviewScan(item.id, 'expert_flagged')}
-                          className="inline-flex items-center gap-1 rounded-lg border border-rose-500/40 bg-rose-950/50 px-3 py-1.5 text-xs font-semibold text-rose-200"
+                          className="inline-flex items-center gap-1 rounded-lg border border-rose-300 bg-rose-50 px-3 py-1.5 text-xs font-semibold text-rose-700 hover:bg-rose-100"
                         >
                           <XCircle size={13} /> Flag Mismatch
                         </button>
@@ -679,16 +667,16 @@ export function AdminExpertPage({ account, onRoleUpdated, onOpenAuth }) {
             )}
           </div>
 
-          <div className="crafty-card rounded-2xl p-5 sm:p-6">
-            <h2 className="flex items-center gap-2 font-serif text-xl font-bold text-[#f0f9fa]">
-              <Building2 size={18} className="text-sky-300" />
+          <div className="crafty-card rounded-xl p-5 sm:p-6">
+            <h2 className="flex items-center gap-2 font-serif text-xl font-bold text-slate-900">
+              <Building2 size={18} className="text-sky-600" />
               Artisan Guild Applications &amp; Directory ({overview.artisansQueue.length})
             </h2>
-            <div className="mt-4 space-y-2.5">
+            <div className="mt-4 divide-y divide-sky-100">
               {overview.artisansQueue.map((art) => (
                 <div
                   key={art.id}
-                  className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#1b4e57] bg-[#06181f] p-3.5 text-xs"
+                  className="flex flex-wrap items-center justify-between gap-3 py-3.5 text-xs first:pt-0 last:pb-0"
                 >
                   <div className="flex items-center gap-3">
                     {art.productImageUrl && (
@@ -699,20 +687,20 @@ export function AdminExpertPage({ account, onRoleUpdated, onOpenAuth }) {
                       />
                     )}
                     <div>
-                      <strong className="text-sm text-[#eef9fa]">{art.guildName}</strong>
-                      <p className="text-[#8ab4bc]">
+                      <strong className="text-sm text-slate-900">{art.guildName}</strong>
+                      <p className="text-slate-600">
                         {art.craftName} · {art.district}, {art.state} · {art.giAuthorizedNo}
                       </p>
                     </div>
                   </div>
                   <div className="flex items-center gap-2">
                     <span
-                      className={`rounded-full px-2.5 py-0.5 text-[10px] font-semibold uppercase ${
+                      className={`rounded-md px-2 py-0.5 text-[10px] font-semibold uppercase ${
                         art.verificationStatus === 'approved'
-                          ? 'bg-teal-500/15 text-teal-300'
+                          ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
                           : art.verificationStatus === 'pending'
-                          ? 'bg-amber-500/15 text-[#f2be66]'
-                          : 'bg-rose-500/15 text-rose-300'
+                          ? 'bg-amber-50 text-amber-700 border border-amber-200'
+                          : 'bg-rose-50 text-rose-700 border border-rose-200'
                       }`}
                     >
                       {art.verificationStatus}
@@ -721,7 +709,7 @@ export function AdminExpertPage({ account, onRoleUpdated, onOpenAuth }) {
                       <button
                         type="button"
                         onClick={() => handleReviewArtisan(art.id, 'approved')}
-                        className="rounded-lg bg-teal-400 px-3 py-1 text-xs font-bold text-[#05181e]"
+                        className="rounded-lg bg-sky-600 px-3 py-1 text-xs font-semibold text-white hover:bg-sky-700"
                       >
                         Approve
                       </button>
@@ -730,7 +718,7 @@ export function AdminExpertPage({ account, onRoleUpdated, onOpenAuth }) {
                       <button
                         type="button"
                         onClick={() => handleReviewArtisan(art.id, 'rejected')}
-                        className="rounded-lg border border-rose-500/40 bg-rose-950/40 px-3 py-1 text-xs font-semibold text-rose-200"
+                        className="rounded-lg border border-rose-300 bg-rose-50 px-3 py-1 text-xs font-semibold text-rose-700 hover:bg-rose-100"
                       >
                         Reject
                       </button>
